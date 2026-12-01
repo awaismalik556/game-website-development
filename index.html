@@ -1,764 +1,875 @@
-<!DOCTYPE html>
-
-<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&amp;family=Playfair+Display:ital,wght@0,600;0,700;1,600&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = {
-    darkMode: "class",
-    theme: {
-      extend: {
-        "colors": {
-          "outline": "#9c8f79",
-          "on-surface-variant": "#d3c5ac",
-          "on-tertiary-fixed-variant": "#005236",
-          "tertiary-container": "#50e0a5",
-          "error": "#ffb4ab",
-          "tertiary-fixed": "#6ffbbe",
-          "surface-container-lowest": "#050d23",
-          "on-background": "#dae2ff",
-          "outline-variant": "#4f4633",
-          "surface-tint": "#f9bd22",
-          "on-secondary-container": "#a4b3ec",
-          "surface-container": "#161f35",
-          "on-surface": "#dae2ff",
-          "surface-variant": "#2c344c",
-          "secondary": "#b5c4fe",
-          "inverse-on-surface": "#273047",
-          "on-error": "#690005",
-          "on-secondary": "#1d2e5e",
-          "inverse-surface": "#dae2ff",
-          "secondary-container": "#354476",
-          "secondary-fixed": "#dbe1ff",
-          "surface-container-high": "#212940",
-          "background": "#091228",
-          "surface-bright": "#303950",
-          "primary-fixed": "#ffdf9f",
-          "surface-dim": "#091228",
-          "on-error-container": "#ffdad6",
-          "primary-container": "#fbbf24",
-          "primary": "#ffe1a7",
-          "on-tertiary-fixed": "#002113",
-          "secondary-fixed-dim": "#b5c4fe",
-          "on-primary": "#402d00",
-          "on-secondary-fixed-variant": "#354476",
-          "on-tertiary": "#003824",
-          "on-primary-container": "#6c4f00",
-          "tertiary": "#71fdbf",
-          "on-tertiary-container": "#006041",
-          "primary-fixed-dim": "#f9bd22",
-          "error-container": "#93000a",
-          "on-primary-fixed": "#261a00",
-          "on-primary-fixed-variant": "#5c4300",
-          "surface-container-low": "#121b31",
-          "tertiary-fixed-dim": "#4edea3",
-          "inverse-primary": "#795900",
-          "on-secondary-fixed": "#041748",
-          "surface-container-highest": "#2c344c",
-          "surface": "#091228"
-        },
-        "borderRadius": {
-          "DEFAULT": "0.25rem",
-          "lg": "0.5rem",
-          "xl": "0.75rem",
-          "full": "9999px"
-        },
-        "spacing": {
-          "space-xl": "2.5rem",
-          "margin": "2rem",
-          "space-lg": "1.5rem",
-          "gutter": "1.25rem",
-          "space-xs": "0.25rem",
-          "gutter-mobile": "0.75rem",
-          "space-sm": "0.5rem",
-          "space-md": "1rem",
-          "margin-mobile": "1rem"
-        },
-        "fontFamily": {
-          "body-sm": [
-            "Outfit"
-          ],
-          "headline-lg": [
-            "Playfair Display"
-          ],
-          "label-lg": [
-            "Outfit"
-          ],
-          "title-md": [
-            "Outfit"
-          ],
-          "body-lg": [
-            "Outfit"
-          ],
-          "headline-md": [
-            "Playfair Display"
-          ],
-          "label-md": [
-            "Outfit"
-          ],
-          "display-lg-mobile": [
-            "Playfair Display"
-          ],
-          "body-md": [
-            "Outfit"
-          ],
-          "headline-lg-mobile": [
-            "Playfair Display"
-          ],
-          "label-sm": [
-            "Outfit"
-          ],
-          "title-lg": [
-            "Outfit"
-          ],
-          "display-lg": [
-            "Playfair Display"
-          ]
-        },
-        "fontSize": {
-          "body-sm": [
-            "13px",
-            {
-              "lineHeight": "18px",
-              "letterSpacing": "0.01em",
-              "fontWeight": "400"
-            }
-          ],
-          "headline-lg": [
-            "36px",
-            {
-              "lineHeight": "44px",
-              "letterSpacing": "-0.01em",
-              "fontWeight": "600"
-            }
-          ],
-          "label-lg": [
-            "14px",
-            {
-              "lineHeight": "20px",
-              "letterSpacing": "0.08em",
-              "fontWeight": "600"
-            }
-          ],
-          "title-md": [
-            "16px",
-            {
-              "lineHeight": "24px",
-              "letterSpacing": "0.02em",
-              "fontWeight": "600"
-            }
-          ],
-          "body-lg": [
-            "18px",
-            {
-              "lineHeight": "28px",
-              "letterSpacing": "0em",
-              "fontWeight": "400"
-            }
-          ],
-          "headline-md": [
-            "24px",
-            {
-              "lineHeight": "32px",
-              "letterSpacing": "0em",
-              "fontWeight": "600"
-            }
-          ],
-          "label-md": [
-            "12px",
-            {
-              "lineHeight": "16px",
-              "letterSpacing": "0.1em",
-              "fontWeight": "600"
-            }
-          ],
-          "display-lg-mobile": [
-            "38px",
-            {
-              "lineHeight": "44px",
-              "letterSpacing": "-0.01em",
-              "fontWeight": "700"
-            }
-          ],
-          "body-md": [
-            "15px",
-            {
-              "lineHeight": "22px",
-              "letterSpacing": "0em",
-              "fontWeight": "400"
-            }
-          ],
-          "headline-lg-mobile": [
-            "28px",
-            {
-              "lineHeight": "36px",
-              "letterSpacing": "0em",
-              "fontWeight": "600"
-            }
-          ],
-          "label-sm": [
-            "10px",
-            {
-              "lineHeight": "14px",
-              "letterSpacing": "0.12em",
-              "fontWeight": "700"
-            }
-          ],
-          "title-lg": [
-            "20px",
-            {
-              "lineHeight": "28px",
-              "letterSpacing": "0.01em",
-              "fontWeight": "600"
-            }
-          ],
-          "display-lg": [
-            "56px",
-            {
-              "lineHeight": "64px",
-              "letterSpacing": "-0.02em",
-              "fontWeight": "700"
-            }
-          ]
-        }
-      },
-    },
-  }</script></head><body class="bg-background font-body-md text-body-md text-on-surface min-h-screen relative selection:bg-primary-container selection:text-on-primary-container"><header class="fixed top-0 left-0 w-full z-50 bg-surface-container-lowest/80 backdrop-blur-md shadow-[0_4px_30px_rgba(5,13,35,0.7)]"><div class="h-20 max-w-7xl mx-auto px-margin flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-md shrink-0"><div class="relative group flex items-center justify-center"><div class="absolute -inset-1.5 rounded-full bg-primary-container/20 blur-sm group-hover:bg-primary-container/40 transition-all"></div><img alt="Rung King Royal Logo" class="h-8 w-auto object-contain relative z-10 drop-shadow-[0_0_8px_rgba(251,191,36,0.4)]" src="https://lh3.googleusercontent.com/aida/ALJJyrC-dV3Vmg_MjIGy90joH7XSJz7NQVQ3i8EALXLkBvsXeoQ_G2hBOuFLW61nfzZ4YxpnYyYGp2LPwtwZqJ3ViKttIPjjY6t1YJJkb9WhjJP2SQcX27LEQOc4g-bT2KN5fPyjcQg0l3wYJEZlWbqM04gaUHOlJonsVI34FuuH2eC8_KhONlBelKZJqzc8mQ00W2Gd5R_ui9pRkJu1gWru5fUHBBUioEMx4WknZp6MozQ"/></div><div class="flex flex-col"><span class="font-headline-md text-headline-md text-primary tracking-wide leading-none">Rung King</span><span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest mt-1">Royal Court Salon</span></div></div><nav class="hidden lg:flex items-center gap-space-lg" data-active-classes="text-primary font-bold"><a aria-current="page" class="transition-colors tracking-wider uppercase text-primary font-bold" data-path="about" href="#about">About</a><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors tracking-wider uppercase" data-path="game-features" href="#features">Game Features</a><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors tracking-wider uppercase" data-path="how-to-play" href="#how-to-play">How to Play</a><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors tracking-wider uppercase" data-path="testimonials" href="#testimonials">Testimonials</a><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors tracking-wider uppercase" data-path="community-blogs" href="#blogs">Community Blogs</a></nav><div class="flex items-center gap-space-md shrink-0"><a class="group relative inline-flex items-center gap-space-sm px-space-md py-space-xs rounded-lg bg-gradient-to-r from-surface-container-highest to-surface-container-high hover:from-primary-container hover:to-primary-fixed-dim text-on-surface hover:text-on-primary-container shadow-[0_0_15px_rgba(251,191,36,0.15)] hover:shadow-[0_0_24px_rgba(251,191,36,0.4)] transition-all duration-300" href="https://play.google.com/store" rel="noopener noreferrer" target="_blank"><div class="flex items-center justify-center w-7 h-7 rounded-md bg-surface-container-lowest/80 text-primary-container group-hover:text-on-primary-container transition-colors"><span class="material-symbols-outlined text-[20px]">play_arrow</span></div><div class="flex flex-col text-left"><span class="font-label-sm text-label-sm leading-tight text-on-surface-variant group-hover:text-on-primary-container/80 transition-colors uppercase">Get it on</span><span class="font-label-lg text-label-lg font-bold leading-tight tracking-normal">Google Play</span></div></a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shrink-0 shadow-[0_0_10px_rgba(255,225,167,0.3)]"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-20 bg-background relative overflow-hidden"><div class="flex flex-col w-full text-on-surface">
-<!-- ========================================== -->
-<!-- 1. HERO SECTION                            -->
-<!-- ========================================== -->
-<section class="relative w-full pt-12 pb-24 px-margin overflow-hidden bg-gradient-to-b from-surface-container-lowest via-background to-surface-container-low">
-<!-- Atmospheric Ambient Glows & Watermarks -->
-<div class="absolute -top-32 left-1/2 -translate-x-1/2 w-[700px] h-[450px] bg-primary-container/15 rounded-full blur-[140px] pointer-events-none"></div>
-<div class="absolute top-1/4 -left-20 w-80 h-80 bg-secondary-container/30 rounded-full blur-[100px] pointer-events-none"></div>
-<div class="absolute top-1/2 -right-20 w-96 h-96 bg-primary-container/10 rounded-full blur-[120px] pointer-events-none"></div>
-<!-- Suit Background Watermarks -->
-<div class="absolute inset-0 flex justify-between items-center opacity-[0.03] select-none pointer-events-none text-9xl px-12 font-headline-lg">
-<span>♠</span>
-<span>♥</span>
-<span>♦</span>
-<span>♣</span>
+<!DOCTYPE html><html class="dark" lang="en"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0" name="viewport"><title>Rung King – Royal Court Piece (Hokm) Card Game</title><meta name="description" content="Rung King is the definitive 4-player Court Piece (Hokm / Rang) card game. Call the Rung, play 2v2 with a silent partner, win coins and climb the leagues. Free on iOS and Android."><meta name="theme-color" content="#0c1324"><meta content="web_standard" name="shell-type"><link href="https://fonts.googleapis.com" rel="preconnect"><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"><link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&amp;family=Space+Grotesk:wght@400;600;700&amp;display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&amp;display=swap" rel="stylesheet"><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}html{scroll-behavior:smooth;}section[id]{scroll-margin-top:5rem;}@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto;}*{animation:none!important;transition:none!important;}}</style><link href="assets/styles.css" rel="stylesheet"></head><body class="bg-background font-body-md text-on-surface antialiased selection:bg-primary-container selection:text-on-primary-container"><header class="fixed top-0 w-full z-50 bg-surface/85 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.25)]"><div class="h-20 max-w-7xl mx-auto px-margin lg:px-margin-desktop flex items-center justify-between gap-gutter"><a class="flex items-center gap-space-sm group" href="#"><div class="w-10 h-10 rounded-xl bg-gradient-to-br from-primary-fixed to-primary-container flex items-center justify-center shadow-[0_0_16px_rgba(245,166,35,0.4)] transition-transform group-hover:scale-105"><span class="material-symbols-outlined text-on-primary-container text-[24px]">military_tech</span></div><div class="flex flex-col"><span class="font-headline-md text-headline-md tracking-wider uppercase text-primary leading-none">Rung King</span><span class="font-label-sm text-label-sm tracking-widest uppercase text-tertiary-fixed-dim opacity-90">Royal Court Card Game</span></div></a><nav class="hidden xl:flex items-center gap-space-lg" data-active-classes="text-primary font-bold"><a class="font-title-md text-title-md text-on-surface-variant hover:text-on-surface transition-colors" href="#about">About</a><a class="font-title-md text-title-md text-on-surface-variant hover:text-on-surface transition-colors" href="#features">Features</a><a class="font-title-md text-title-md text-on-surface-variant hover:text-on-surface transition-colors" href="#coin-pool">Coin Pool</a><a class="font-title-md text-title-md text-on-surface-variant hover:text-on-surface transition-colors" href="#community">Community</a><a class="font-title-md text-title-md text-on-surface-variant hover:text-on-surface transition-colors" href="#blog">Blog</a><a class="font-title-md text-title-md text-on-surface-variant hover:text-on-surface transition-colors" href="#reviews">Reviews</a></nav><div class="flex items-center gap-space-md"><button aria-controls="mobile-menu" aria-expanded="false" aria-label="Open menu" class="xl:hidden w-10 h-10 rounded-xl bg-surface-container-high flex items-center justify-center text-on-surface" id="menu-btn" type="button"><span class="material-symbols-outlined">menu</span></button><a class="hidden sm:inline-flex items-center justify-center px-space-lg py-space-sm rounded-xl font-label-lg text-label-lg tracking-wider uppercase bg-gradient-to-r from-primary-fixed to-primary-container text-on-primary-container shadow-[0_4px_20px_rgba(245,166,35,0.4)] hover:brightness-110 active:scale-95 transition-all" href="#download">Download Game</a></div></div><div class="hidden xl:hidden border-t border-outline-variant/30 bg-surface/95 backdrop-blur-xl" id="mobile-menu"><nav class="max-w-7xl mx-auto px-margin py-space-md flex flex-col gap-space-xs"><a class="font-title-md text-title-md text-on-surface-variant hover:text-primary py-space-sm" href="#about">About</a><a class="font-title-md text-title-md text-on-surface-variant hover:text-primary py-space-sm" href="#features">Features</a><a class="font-title-md text-title-md text-on-surface-variant hover:text-primary py-space-sm" href="#coin-pool">Coin Pool</a><a class="font-title-md text-title-md text-on-surface-variant hover:text-primary py-space-sm" href="#community">Community</a><a class="font-title-md text-title-md text-on-surface-variant hover:text-primary py-space-sm" href="#blog">Blog</a><a class="font-title-md text-title-md text-on-surface-variant hover:text-primary py-space-sm" href="#reviews">Reviews</a><a class="mt-space-xs inline-flex items-center justify-center px-space-lg py-space-sm rounded-xl font-label-lg text-label-lg tracking-wider uppercase bg-gradient-to-r from-primary-fixed to-primary-container text-on-primary-container" href="#download">Download Game</a></nav></div></header><main class="w-full pt-20 bg-background min-h-screen"><div class="flex flex-col w-full text-on-surface selection:bg-primary-container selection:text-on-primary-container overflow-hidden">
+<!-- HERO SECTION -->
+<section class="relative w-full overflow-hidden bg-gradient-to-b from-surface via-surface-container-lowest to-surface pt-12 pb-24 lg:pt-20 lg:pb-32">
+<!-- Ambient Pattern & Glows -->
+<div class="absolute inset-0 pointer-events-none opacity-10 bg-[radial-gradient(#ffc880_1px,transparent_1px)] [background-size:28px_28px]"></div>
+<div class="absolute -top-40 left-1/2 -translate-x-1/2 w-[700px] h-[450px] bg-secondary-container/20 rounded-full blur-[140px] pointer-events-none"></div>
+<div class="absolute top-1/3 -right-20 w-[400px] h-[400px] bg-primary-container/15 rounded-full blur-[120px] pointer-events-none"></div>
+<div class="max-w-7xl mx-auto px-margin lg:px-margin-desktop relative z-10">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-center">
+<!-- Left Hero Copy -->
+<div class="lg:col-span-7 flex flex-col items-start gap-space-md">
+<div class="inline-flex items-center gap-space-xs px-space-md py-space-xs rounded-full bg-surface-container-high/80 backdrop-blur-md shadow-sm">
+<span class="material-symbols-outlined text-primary text-[18px]">verified</span>
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-widest">The #1 Royal Court Piece (Hokm) Arena</span>
 </div>
-<div class="max-w-7xl mx-auto flex flex-col items-center text-center relative z-10">
-<!-- Regal Top Badge -->
-<div class="inline-flex items-center gap-space-sm px-space-md py-space-xs rounded-full bg-surface-container-high/80 backdrop-blur-md shadow-[0_0_20px_rgba(251,191,36,0.18)] mb-space-lg">
-<span class="text-[18px]">👑</span>
-<span class="font-label-lg text-label-lg tracking-wider text-primary font-bold uppercase">
-          THE #1 ROYAL COURT PIECE &amp; RUNG EXPERIENCE
-        </span>
-</div>
-<!-- Headline -->
-<h1 class="font-headline-lg text-display-lg md:text-[68px] md:leading-[1.1] text-primary tracking-tight max-w-4xl drop-shadow-[0_4px_16px_rgba(0,0,0,0.8)]">
-        Master the Royal Court.<br/>
-<span class="text-transparent bg-clip-text bg-gradient-to-r from-primary-fixed via-primary-container to-surface-tint">
-          Rule Every Trick.
-        </span>
+<h1 class="font-display-hero text-display-hero-mobile md:text-display-hero text-on-surface tracking-tight">
+            Rule the Court in <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary-fixed via-primary-container to-surface-tint">Rung King</span>
 </h1>
-<!-- Subtitle -->
-<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mt-space-md mb-space-xl">
-        Experience the ultimate 4-player, 2-team strategic trick-taking card game. Team up with partners worldwide, declare your winning Rung, and dominate the sovereign velvet baize.
-      </p>
-<!-- High-Visibility CTA Buttons -->
-<div class="flex flex-col sm:flex-row items-center justify-center gap-space-md w-full sm:w-auto mb-space-xl">
-<a class="group relative inline-flex items-center justify-center gap-space-md px-8 py-4 rounded-xl bg-gradient-to-r from-primary-container via-surface-tint to-primary-fixed-dim text-on-primary-container font-label-lg text-label-lg uppercase tracking-wider font-bold shadow-[0_0_35px_rgba(251,191,36,0.5)] hover:shadow-[0_0_50px_rgba(251,191,36,0.8)] hover:scale-[1.02] active:scale-[0.98] transition-all duration-300 w-full sm:w-auto" href="https://play.google.com/store" rel="noopener noreferrer" target="_blank">
-<div class="w-8 h-8 rounded-lg bg-surface-container-lowest/90 flex items-center justify-center text-primary-container shadow-inner">
-<span class="material-symbols-outlined text-[22px]">play_arrow</span>
-</div>
-<div class="flex flex-col text-left">
-<span class="font-label-sm text-label-sm leading-none opacity-80 uppercase tracking-widest">Available Now</span>
-<span class="font-title-md text-title-md leading-tight text-on-primary-container font-bold">Download on Google Play</span>
-</div>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">
+            Experience the definitive 4-player trick-taking card showdown. Call the Rung, synchronize with your partner in silence, capture the 7 Sars, and dominate high-stakes imperial tables across the globe.
+          </p>
+<!-- Dual CTAs -->
+<div class="flex flex-wrap items-center gap-space-md pt-space-sm w-full sm:w-auto">
+<a class="inline-flex items-center justify-center gap-space-sm px-space-xl py-space-md rounded-xl font-label-lg text-label-lg uppercase tracking-wider bg-gradient-to-r from-primary-fixed via-primary-container to-surface-tint text-on-primary-container shadow-[0_8px_30px_rgba(245,166,35,0.45)] hover:brightness-110 active:scale-95 transition-all" href="#download">
+<span class="material-symbols-outlined text-[22px]">download</span>
+<span>Download Free</span>
 </a>
-<a class="inline-flex items-center justify-center gap-space-sm px-7 py-4 rounded-xl bg-surface-container-high/90 hover:bg-surface-bright text-on-surface hover:text-primary transition-all duration-300 shadow-lg w-full sm:w-auto" href="#about">
-<span class="material-symbols-outlined text-primary text-[22px]">playing_cards</span>
-<span class="font-label-lg text-label-lg tracking-wider uppercase font-semibold">Explore Salon</span>
-</a>
+<button class="inline-flex items-center justify-center gap-space-sm px-space-lg py-space-md rounded-xl font-label-lg text-label-lg uppercase tracking-wider bg-surface-container-high/90 hover:bg-surface-variant text-on-surface shadow-md transition-all active:scale-95" id="open-rules" type="button">
+<span class="material-symbols-outlined text-tertiary text-[20px]">smart_display</span>
+<span>How To Play</span>
+</button>
 </div>
-<!-- Trust Pill Metrics -->
-<div class="flex flex-wrap items-center justify-center gap-y-3 gap-x-6 px-6 py-3 rounded-full bg-surface-container/70 backdrop-blur-md shadow-md text-on-surface-variant font-label-md text-label-md mb-space-xl">
+<!-- App Store Badges -->
+<div class="flex items-center gap-space-md pt-space-xs text-on-surface-variant">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-tertiary-fixed-dim text-[20px]">phone_iphone</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">iOS App Store</span>
+</div>
+<span class="text-outline-variant">•</span>
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[20px]">android</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Google Play</span>
+</div>
+<span class="text-outline-variant">•</span>
+<span class="font-label-sm text-label-sm text-tertiary-fixed-dim font-bold">100% Free to Play</span>
+</div>
+<!-- Stats Strip -->
+<div class="grid grid-cols-2 sm:grid-cols-4 gap-space-md w-full pt-space-lg mt-space-sm bg-surface-container-low/70 backdrop-blur-xl p-space-md rounded-2xl shadow-xl">
+<div class="flex flex-col">
+<span class="font-headline-md text-headline-md text-primary font-bold">5M+</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Downloads</span>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-0.5 text-primary">
+<span class="font-headline-md text-headline-md font-bold">4.8</span>
+<span class="material-symbols-outlined text-[18px]">star</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">App Rating</span>
+</div>
+<div class="flex flex-col">
+<span class="font-headline-md text-headline-md text-tertiary-fixed-dim font-bold">100K+</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Daily Players</span>
+</div>
+<div class="flex flex-col">
+<span class="font-headline-md text-headline-md text-secondary-fixed font-bold">0ms</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Zero-Lag Sync</span>
+</div>
+</div>
+</div>
+<!-- Right Hero Visual: 3D Isometric Card Table Replica -->
+<div class="lg:col-span-5 relative flex justify-center items-center">
+<div class="relative w-full max-w-[500px] aspect-[4/3] rounded-3xl p-space-md bg-gradient-to-br from-surface-container to-surface-container-lowest shadow-[0_20px_60px_rgba(0,0,0,0.8)] flex flex-col justify-between overflow-hidden">
+<!-- Table Felt Mockup -->
+<div class="absolute inset-2 rounded-2xl bg-[radial-gradient(ellipse_at_center,_#0b2b68_0%,_#071536_75%,_#040a1b_100%)] shadow-inner flex flex-col justify-between p-space-md">
+<div class="absolute inset-0 opacity-15 pointer-events-none bg-[radial-gradient(#24e6ff_1px,transparent_1px)] [background-size:16px_16px]"></div>
+<!-- Top Partner Node -->
+<div class="relative z-10 flex flex-col items-center">
+<div class="w-12 h-12 rounded-full p-0.5 bg-gradient-to-tr from-primary-fixed to-primary-container shadow-[0_0_15px_rgba(245,166,35,0.4)] flex items-center justify-center">
+<div class="w-full h-full rounded-full bg-surface-container-high flex items-center justify-center font-headline-md text-title-md text-primary">👑</div>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface mt-1 bg-surface-container-high/90 px-2 py-0.5 rounded-full">Partner: Omer_Star</span>
+</div>
+<!-- Mid Table Action -->
+<div class="relative z-10 flex items-center justify-between px-2">
+<!-- Rival Left -->
+<div class="flex flex-col items-center">
+<div class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center text-on-surface shadow-md">
+<span class="material-symbols-outlined text-[20px] text-tertiary">person</span>
+</div>
+<span class="font-label-sm text-[10px] text-on-surface-variant mt-1">Ali_Baba</span>
+</div>
+<!-- Center Trick Pot -->
+<div class="flex flex-col items-center gap-1 bg-surface-container-lowest/80 px-4 py-2 rounded-xl backdrop-blur-md shadow-lg">
 <div class="flex items-center gap-1.5 text-primary">
-<span class="material-symbols-outlined text-[16px] text-primary-container" style="font-variation-settings: 'FILL' 1;">star</span>
-<span class="font-bold text-on-surface">4.8 Rating</span> on Play Store
-        </div>
-<span class="text-outline-variant">•</span>
-<div class="flex items-center gap-1.5">
-<span class="material-symbols-outlined text-[16px] text-tertiary">groups</span>
-<span class="font-bold text-on-surface">500K+</span> Active Rung Callers
-        </div>
-<span class="text-outline-variant">•</span>
-<div class="flex items-center gap-1.5 text-tertiary">
-<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">verified</span>
-<span class="font-bold text-on-surface">100% Fair Play</span> Certified RNG
-        </div>
+<span class="material-symbols-outlined text-[18px]">monetization_on</span>
+<span class="font-title-lg text-title-md text-primary">2,000</span>
 </div>
-<!-- Hero Device Mockup Showcasing Gameplay Screenshot -->
-<div class="relative w-full max-w-5xl mt-4">
-<!-- Tablet/Phone Luxury Gilded Chassis -->
-<div class="relative rounded-3xl p-3 sm:p-4 bg-gradient-to-b from-primary/30 via-surface-container-high to-surface-container-lowest shadow-[0_25px_70px_rgba(0,0,0,0.9),0_0_50px_rgba(251,191,36,0.2)]">
-<div class="relative overflow-hidden rounded-2xl bg-surface-container-lowest">
-<!-- Authentic Game Table Screenshot -->
-<img alt="Rung King Royal Court Gameplay Arena" class="w-full h-auto object-cover block shadow-2xl" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBUg1nMQ3m58yoTUYjAxTqek9ikRxyfPe__GbBQX--d8FqAP82rero-r_i6jSvOvggIic6CH4WdNKGEj_wlbo-EZA8S2G1iegVOFRG17VE7B8KF2khNg50c67Q-RsiZEVBFbWskws2R9l0b32VgR_AcbGmdK-yb3-XcNZUhAi0C_QQUmA_itLGVu2DW_0-sdZpIGsr2dTevS_QHtloENxOlSpqr1v_OES0LKzBkehOp42GCU7h6CkTf"/>
-<!-- Dynamic Floating Chip Callout -->
-<div class="hidden sm:flex items-center gap-2 absolute top-6 right-8 bg-surface-container-lowest/90 backdrop-blur-md px-4 py-2 rounded-xl shadow-[0_0_20px_rgba(251,191,36,0.3)]">
-<span class="material-symbols-outlined text-primary-container text-[20px]" style="font-variation-settings: 'FILL' 1;">monetization_on</span>
-<span class="font-title-md text-title-md text-primary font-bold">20,000 Starting Chips</span>
-</div>
-<!-- Active Trump Call Overlay Marker -->
-<div class="hidden sm:flex items-center gap-2 absolute bottom-6 left-8 bg-surface-container-lowest/90 backdrop-blur-md px-4 py-2 rounded-xl shadow-[0_0_25px_rgba(251,191,36,0.4)]">
-<div class="w-3 h-3 rounded-full bg-primary-container animate-pulse"></div>
-<span class="font-label-md text-label-md text-on-surface uppercase tracking-wider">Trump Declared: <strong class="text-primary">♦ Diamonds</strong></span>
+<div class="flex items-center gap-2">
+<span class="px-2 py-0.5 rounded bg-secondary-container text-on-secondary-container font-label-sm text-[10px] uppercase font-bold">Rung: ♠ Spades</span>
 </div>
 </div>
+<!-- Rival Right -->
+<div class="flex flex-col items-center">
+<div class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center text-on-surface shadow-md">
+<span class="material-symbols-outlined text-[20px] text-error">person</span>
 </div>
-<!-- Floating King of Hearts & Royal Chips Accent -->
-<div class="hidden lg:flex flex-col items-center absolute -bottom-10 -right-8 p-4 rounded-2xl bg-surface-container-high/90 backdrop-blur-md shadow-[0_20px_40px_rgba(0,0,0,0.8),0_0_30px_rgba(251,191,36,0.25)] -rotate-3 hover:rotate-0 transition-transform">
-<span class="font-headline-md text-headline-md text-primary leading-none">K ♥</span>
-<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest mt-1">High Card</span>
-</div>
-</div>
-</div>
-</section>
-<!-- ========================================== -->
-<!-- 2. ABOUT SECTION                           -->
-<!-- ========================================== -->
-<section class="relative w-full py-24 px-margin bg-surface-container-low" id="about">
-<div class="max-w-7xl mx-auto">
-<!-- Section Header with Filigree -->
-<div class="flex flex-col items-center text-center mb-16">
-<div class="flex items-center gap-3 text-primary-container mb-2">
-<div class="w-12 h-[1px] bg-gradient-to-r from-transparent to-primary-container"></div>
-<span class="font-label-sm text-label-sm uppercase tracking-widest font-bold">Ancient Tradition, Modern Thrill</span>
-<div class="w-12 h-[1px] bg-gradient-to-l from-transparent to-primary-container"></div>
-</div>
-<h2 class="font-headline-lg text-headline-lg md:text-[44px] text-primary tracking-tight">
-          The Heritage of Court Piece &amp; Rung, Reborn
-        </h2>
-</div>
-<!-- Two-Column Grid -->
-<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-<!-- Left: Narrative & Philosophy -->
-<div class="lg:col-span-6 flex flex-col gap-6">
-<div class="p-8 rounded-2xl bg-surface-container/80 backdrop-blur-md shadow-xl relative overflow-hidden">
-<div class="absolute -right-8 -bottom-8 text-surface-container-highest/20 text-9xl font-headline-lg select-none">
-              ♠
-            </div>
-<h3 class="font-headline-md text-headline-md text-primary mb-3">
-              The Sovereign Game of Telepathy &amp; Tactics
-            </h3>
-<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed mb-4">
-              Known variously as <em>Court Piece</em>, <em>Rung</em>, <em>Rang</em>, <em>Hokm</em>, and <em>Pees</em> across royal salons from Lahore to London, this venerable pastime has enthralled tacticians for generations. It is a game of unspoken partner synergy, sharp memory, and decisive trump declaration.
-            </p>
-<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
-<strong>Rung King</strong> brings this heritage into the modern digital age. We meticulously preserve authentic traditional subcontinent rules while integrating low-latency global matchmaking, crystal-clear soundscapes, and an environment sculpted for high-stakes card masters.
-            </p>
-</div>
-<div class="grid grid-cols-2 gap-4">
-<div class="p-5 rounded-xl bg-surface-container shadow-md flex flex-col gap-1">
-<span class="font-display-lg text-[32px] text-primary font-bold">13</span>
-<span class="font-title-md text-title-md text-on-surface font-semibold">Tricks to Master</span>
-<span class="font-body-sm text-body-sm text-on-surface-variant">Capture 7 Sars to conquer the hand or 13 for a coat.</span>
-</div>
-<div class="p-5 rounded-xl bg-surface-container shadow-md flex flex-col gap-1">
-<span class="font-display-lg text-[32px] text-tertiary font-bold">0ms</span>
-<span class="font-title-md text-title-md text-on-surface font-semibold">Smooth Play</span>
-<span class="font-body-sm text-body-sm text-on-surface-variant">Real-time synchronized hand flow across platforms.</span>
+<span class="font-label-sm text-[10px] text-on-surface-variant mt-1">Desi_Legend</span>
 </div>
 </div>
+<!-- Bottom User Fanned Hand Cards Preview -->
+<div class="relative z-10 flex flex-col items-center">
+<div class="flex -space-x-4 hover:-space-x-2 transition-all duration-300">
+<div class="w-10 h-16 bg-surface-bright rounded-md shadow-xl flex flex-col items-center justify-between p-1 -rotate-12 transform hover:-translate-y-3 transition-transform">
+<span class="font-label-sm text-[11px] font-bold text-error leading-none">A♦</span>
+<span class="material-symbols-outlined text-[14px] text-error">favorite</span>
 </div>
-<!-- Right: Profile Modal Showcase -->
-<div class="lg:col-span-6 flex flex-col items-center">
-<div class="relative w-full rounded-2xl overflow-hidden shadow-[0_20px_50px_rgba(0,0,0,0.8),0_0_30px_rgba(251,191,36,0.15)] bg-surface-container-lowest p-2">
-<!-- Screenshot: Profile Details & Stats -->
-<img alt="Rung King Royal Player Profile and Statistics Modal" class="w-full h-auto object-cover rounded-xl shadow-inner" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAqntyjD_F6OUebyG32bliV5YazPhxCpuaTu153oLXS2LJwls60Pr1NUEiiwQokLqzj1mZllDKWu8MuKWihiEMbN8LOUNv-sSbVBt5Sj3jyRW7wOz0s9hm1uzvDXYasFxaQ-m-0PNW9ztpCwFMm2u-MmTUxPZ6rcpuaigEfn4cKY_dHT3bIlJ7i979WojzkGGr9_cQzH6wqdL6xSjUQ3hpgSwAb89LpJQBXuU9JB666BhJA9EPnTmel"/>
-<div class="p-4 flex flex-col gap-2">
-<div class="flex items-center justify-between">
-<span class="font-label-lg text-label-lg text-primary font-bold uppercase tracking-wider">Player Dossier System</span>
-<span class="px-2.5 py-0.5 rounded-full bg-primary-container/20 text-primary-container font-label-sm text-label-sm font-bold">Live Stats</span>
+<div class="w-10 h-16 bg-surface-bright rounded-md shadow-xl flex flex-col items-center justify-between p-1 -rotate-6 transform hover:-translate-y-3 transition-transform">
+<span class="font-label-sm text-[11px] font-bold text-error leading-none">K♦</span>
+<span class="material-symbols-outlined text-[14px] text-error">diamond</span>
 </div>
-<p class="font-body-sm text-body-sm text-on-surface-variant">
-                Every Sar won, match conceded, and Coat captured is recorded into your permanent sovereign profile. Upgrade avatars, inspect rival stats, and build your card court legacy.
-              </p>
+<div class="w-10 h-16 bg-surface-bright rounded-md shadow-[0_0_12px_rgba(245,166,35,0.6)] flex flex-col items-center justify-between p-1 transform hover:-translate-y-3 transition-transform">
+<span class="font-label-sm text-[11px] font-bold text-primary leading-none">A♠</span>
+<span class="material-symbols-outlined text-[14px] text-primary">eco</span>
+</div>
+<div class="w-10 h-16 bg-surface-bright rounded-md shadow-xl flex flex-col items-center justify-between p-1 rotate-6 transform hover:-translate-y-3 transition-transform">
+<span class="font-label-sm text-[11px] font-bold text-on-surface leading-none">J♣</span>
+<span class="material-symbols-outlined text-[14px] text-on-surface">filter_vintage</span>
+</div>
+<div class="w-10 h-16 bg-surface-bright rounded-md shadow-xl flex flex-col items-center justify-between p-1 rotate-12 transform hover:-translate-y-3 transition-transform">
+<span class="font-label-sm text-[11px] font-bold text-on-surface leading-none">10♣</span>
+<span class="material-symbols-outlined text-[14px] text-on-surface">filter_vintage</span>
+</div>
+</div>
+<span class="font-label-sm text-[10px] text-primary mt-1 font-bold tracking-wider">YOU (RUNG CALLER)</span>
+</div>
+</div>
+<!-- Floating Badge -->
+<div class="absolute bottom-3 right-3 z-20 bg-gradient-to-r from-primary-fixed to-primary-container text-on-primary-container px-3 py-1 rounded-xl shadow-lg flex items-center gap-1 font-label-sm text-[11px] font-bold">
+<span class="material-symbols-outlined text-[16px]">stars</span>
+<span>LIVE TABLE PREVIEW</span>
 </div>
 </div>
 </div>
 </div>
 </div>
 </section>
-<!-- ========================================== -->
-<!-- 3. GAME FEATURES SECTION                   -->
-<!-- ========================================== -->
-<section class="relative w-full py-24 px-margin bg-background" id="features">
-<!-- Center Glow -->
-<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[500px] bg-secondary-container/20 rounded-full blur-[150px] pointer-events-none"></div>
-<div class="max-w-7xl mx-auto relative z-10">
-<!-- Section Heading -->
-<div class="flex flex-col items-center text-center mb-16">
-<span class="font-label-sm text-label-sm text-primary uppercase tracking-widest font-bold mb-2">Refined Gaming Mechanics</span>
-<h2 class="font-headline-lg text-headline-lg md:text-[44px] text-primary tracking-tight">
-          Built for True Card Game Royalty
+<!-- SCREENSHOT SHOWCASE & AUTHENTIC COURT PIECE INTRODUCTION -->
+<section class="w-full py-space-xl bg-surface-container-lowest relative" id="about">
+<div class="max-w-7xl mx-auto px-margin lg:px-margin-desktop">
+<div class="flex flex-col items-center text-center gap-space-xs max-w-3xl mx-auto mb-space-xl">
+<span class="font-label-sm text-label-sm text-tertiary uppercase tracking-widest font-bold">Heritage &amp; Strategy</span>
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface">
+          Master the Ancient Art of Court Piece
         </h2>
-<p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl mt-3">
-          Engineered with mathematical precision for competitive trick-takers and weekend parlor enthusiasts alike.
+<p class="font-body-md text-body-md text-on-surface-variant">
+          Court Piece (also celebrated as Hokm, Rung, or Rang) is the ultimate test of non-verbal card coordination. Played by four tacticians in fixed partnerships, the game hinges on predicting suits, declaring trump, and securing consecutive Sars.
         </p>
 </div>
-<!-- 6 Luxury Feature Cards -->
-<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-<!-- Feature 1 -->
-<div class="p-8 rounded-2xl bg-surface-container/70 backdrop-blur-md shadow-xl hover:bg-surface-container-high transition-all duration-300 flex flex-col gap-4 group">
-<div class="w-14 h-14 rounded-xl bg-surface-container-highest flex items-center justify-center text-primary-container group-hover:scale-110 transition-transform shadow-inner">
-<span class="material-symbols-outlined text-[30px]" style="font-variation-settings: 'FILL' 1;">handshake</span>
+<!-- Core 4 Pillars Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-lg mb-space-xl">
+<div class="bg-surface-container p-space-lg rounded-2xl shadow-md flex flex-col gap-space-sm hover:-translate-y-1 transition-transform">
+<div class="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[28px]">gavel</span>
 </div>
-<h3 class="font-title-lg text-title-lg text-primary font-bold">Strategic 2v2 Partner Play</h3>
+<h3 class="font-title-lg text-title-lg text-on-surface">The Trump Declaration</h3>
 <p class="font-body-md text-body-md text-on-surface-variant">
-            Cooperate seamlessly with your partner seated across the table. Signal your hand strength through deliberate discards, smart leads, and strategic trick feeds without uttering a single word.
+            The eldest hand receives their first 5 cards and selects the governing Rung (Trump suit) before any card is played.
           </p>
 </div>
-<!-- Feature 2 -->
-<div class="p-8 rounded-2xl bg-surface-container/70 backdrop-blur-md shadow-xl hover:bg-surface-container-high transition-all duration-300 flex flex-col gap-4 group">
-<div class="w-14 h-14 rounded-xl bg-surface-container-highest flex items-center justify-center text-primary-container group-hover:scale-110 transition-transform shadow-inner">
-<span class="material-symbols-outlined text-[30px]" style="font-variation-settings: 'FILL' 1;">military_tech</span>
+<div class="bg-surface-container p-space-lg rounded-2xl shadow-md flex flex-col gap-space-sm hover:-translate-y-1 transition-transform">
+<div class="w-12 h-12 rounded-xl bg-secondary/10 flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[28px]">handshake</span>
 </div>
-<h3 class="font-title-lg text-title-lg text-primary font-bold">Official Rung Caller Mode</h3>
+<h3 class="font-title-lg text-title-lg text-on-surface">Silent Partner Synergy</h3>
 <p class="font-body-md text-body-md text-on-surface-variant">
-            Win the honor of declaring the Trump suit immediately after the first 5 cards are dealt. Assess your odds, pick your dominion, and dictate how the remaining 8 cards unfold.
+            No speaking allowed. Communicate purely through card values: duck small when your ally reigns, unblock aces when commanding.
           </p>
 </div>
-<!-- Feature 3 -->
-<div class="p-8 rounded-2xl bg-surface-container/70 backdrop-blur-md shadow-xl hover:bg-surface-container-high transition-all duration-300 flex flex-col gap-4 group">
-<div class="w-14 h-14 rounded-xl bg-surface-container-highest flex items-center justify-center text-primary-container group-hover:scale-110 transition-transform shadow-inner">
-<span class="material-symbols-outlined text-[30px]" style="font-variation-settings: 'FILL' 1;">public</span>
+<div class="bg-surface-container p-space-lg rounded-2xl shadow-md flex flex-col gap-space-sm hover:-translate-y-1 transition-transform">
+<div class="w-12 h-12 rounded-xl bg-tertiary/10 flex items-center justify-center text-tertiary">
+<span class="material-symbols-outlined text-[28px]">military_tech</span>
 </div>
-<h3 class="font-title-lg text-title-lg text-primary font-bold">Real-Time Global Tables</h3>
+<h3 class="font-title-lg text-title-lg text-on-surface">The 7 Sars Triumph</h3>
 <p class="font-body-md text-body-md text-on-surface-variant">
-            Instant matchmaking pairs you with passionate card masters across India, Pakistan, the Gulf, the United Kingdom, and the United States in dedicated high-performance rooms.
+            Winning 7 hands (Sars) wins the round. Capture all 7 consecutively from deal to achieve the mythical court-sweeping "Court"!
           </p>
 </div>
-<!-- Feature 4 -->
-<div class="p-8 rounded-2xl bg-surface-container/70 backdrop-blur-md shadow-xl hover:bg-surface-container-high transition-all duration-300 flex flex-col gap-4 group">
-<div class="w-14 h-14 rounded-xl bg-surface-container-highest flex items-center justify-center text-primary-container group-hover:scale-110 transition-transform shadow-inner">
-<span class="material-symbols-outlined text-[30px]" style="font-variation-settings: 'FILL' 1;">account_circle</span>
+<div class="bg-surface-container p-space-lg rounded-2xl shadow-md flex flex-col gap-space-sm hover:-translate-y-1 transition-transform">
+<div class="w-12 h-12 rounded-xl bg-primary-container/20 flex items-center justify-center text-primary-fixed-dim">
+<span class="material-symbols-outlined text-[28px]">casino</span>
 </div>
-<h3 class="font-title-lg text-title-lg text-primary font-bold">In-Depth Stats &amp; Avatars</h3>
+<h3 class="font-title-lg text-title-lg text-on-surface">High Stakes Coin Pool</h3>
 <p class="font-body-md text-body-md text-on-surface-variant">
-            Inspect detailed match history, win rates, and Sars captured. Unlock regal portrait frames, bespoke avatars, and climb tiered ladders from Court Novice up to Sovereign Maharaja.
-          </p>
-</div>
-<!-- Feature 5 -->
-<div class="p-8 rounded-2xl bg-surface-container/70 backdrop-blur-md shadow-xl hover:bg-surface-container-high transition-all duration-300 flex flex-col gap-4 group">
-<div class="w-14 h-14 rounded-xl bg-surface-container-highest flex items-center justify-center text-primary-container group-hover:scale-110 transition-transform shadow-inner">
-<span class="material-symbols-outlined text-[30px]" style="font-variation-settings: 'FILL' 1;">toll</span>
-</div>
-<h3 class="font-title-lg text-title-lg text-primary font-bold">Coin Staking &amp; High-Rollers</h3>
-<p class="font-body-md text-body-md text-on-surface-variant">
-            Start with 20,000 complimentary chips upon entry. Ascend from modest local clubs to private high-roller lounges where fortunes are decided by a single well-timed card.
-          </p>
-</div>
-<!-- Feature 6 -->
-<div class="p-8 rounded-2xl bg-surface-container/70 backdrop-blur-md shadow-xl hover:bg-surface-container-high transition-all duration-300 flex flex-col gap-4 group">
-<div class="w-14 h-14 rounded-xl bg-surface-container-highest flex items-center justify-center text-primary-container group-hover:scale-110 transition-transform shadow-inner">
-<span class="material-symbols-outlined text-[30px]" style="font-variation-settings: 'FILL' 1;">smart_toy</span>
-</div>
-<h3 class="font-title-lg text-title-lg text-primary font-bold">Adaptive Offline AI Practice</h3>
-<p class="font-body-md text-body-md text-on-surface-variant">
-            No internet? Hone your card counting and partner reading instincts against bots tuned by grandmaster Court Piece players. Perfect your tactics before entering the global arena.
+            Wager royal coins in multi-tiered tables from 500 up to 50,000 coins. Double stakes with imperial bonus cards!
           </p>
 </div>
 </div>
+<!-- Screenshot Comparison / Showcase Gallery -->
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-space-lg items-stretch">
+<!-- Screenshot 1 Card -->
+<div class="bg-surface-container-high rounded-3xl overflow-hidden shadow-xl flex flex-col">
+<div class="p-space-md bg-surface-container flex items-center justify-between">
+<span class="font-title-md text-title-md text-primary font-bold">Interactive Game Table</span>
+<span class="font-label-sm text-label-sm bg-secondary-container text-on-secondary-container px-2 py-0.5 rounded-full">In-Match UI</span>
 </div>
-</section>
-<!-- ========================================== -->
-<!-- 4. HOW TO PLAY SECTION                     -->
-<!-- ========================================== -->
-<section class="relative w-full py-24 px-margin bg-surface-container-lowest" id="how-to-play">
-<div class="max-w-7xl mx-auto">
-<!-- Section Header -->
-<div class="flex flex-col items-center text-center mb-16">
-<div class="flex items-center gap-3 text-primary-container mb-2">
-<div class="w-12 h-[1px] bg-gradient-to-r from-transparent to-primary-container"></div>
-<span class="font-label-sm text-label-sm uppercase tracking-widest font-bold">Step-by-Step Mastery</span>
-<div class="w-12 h-[1px] bg-gradient-to-l from-transparent to-primary-container"></div>
+<div class="relative w-full aspect-video bg-surface-container-lowest overflow-hidden">
+<img alt="Rung King 4-Player Card Game Table Interface" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAxv3WxjHi0P5YDNJFoSnru3YyyMG28iaZ7mLAQNld4hxWj3lUY7AQ77JERgzIYDtRvTUgo-lcCOQxc3mvar164jI2Gi6ZaRyPZcWTNXUkQH92epXc2ud2UkElBmRqdOM2GwbFnx-4hAY_ngj5tSlMx9CIrt_FAKf9SdqB-5YF9g9bXAeFuy7v35JdAT0-JbeCzEvCg5-jComdp3DJNIM7JxIrdcRj8_sm4C51QCqSczWvkOuZcvWleNA">
 </div>
-<h2 class="font-headline-lg text-headline-lg md:text-[44px] text-primary tracking-tight">
-          How to Play Rung (The Basics to Mastery)
-        </h2>
-<p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl mt-3">
-          Straightforward rules, infinite tactical depth. Learn the sovereign laws of the table in four simple stages.
-        </p>
-</div>
-<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-<!-- Left: 4-Step Interactive Progression -->
-<div class="lg:col-span-7 flex flex-col gap-4">
-<!-- Step 1 -->
-<div class="p-6 rounded-2xl bg-surface-container/60 hover:bg-surface-container transition-colors shadow-md flex items-start gap-5">
-<div class="w-12 h-12 rounded-xl bg-primary-container text-on-primary-container font-headline-md text-headline-md flex items-center justify-center shrink-0 font-bold shadow-md">
-              1
-            </div>
-<div class="flex flex-col">
-<span class="font-title-lg text-title-lg text-primary font-bold">The Setup (4 Players, 2 Teams)</span>
-<p class="font-body-md text-body-md text-on-surface-variant mt-1">
-                You (bottom) and the player across (top) form Team A; players left and right form Team B. You never view each other's cards—coordinate solely through tricks and smart discards!
-              </p>
+<div class="p-space-md flex flex-col gap-space-xs">
+<h4 class="font-title-md text-title-md text-on-surface">Full 4-Player Table Flow</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Notice the 2v2 Team Sar counters (Team A vs Team B), live coin stakes, card fan physics, and active turn halo glow.
+            </p>
 </div>
 </div>
-<!-- Step 2 -->
-<div class="p-6 rounded-2xl bg-surface-container/60 hover:bg-surface-container transition-colors shadow-md flex items-start gap-5">
-<div class="w-12 h-12 rounded-xl bg-primary-container text-on-primary-container font-headline-md text-headline-md flex items-center justify-center shrink-0 font-bold shadow-md">
-              2
-            </div>
-<div class="flex flex-col">
-<span class="font-title-lg text-title-lg text-primary font-bold">The Deal &amp; Calling the Rung</span>
-<p class="font-body-md text-body-md text-on-surface-variant mt-1">
-                The first 5 cards are dealt to the designated Caller. Review your hand and select your strongest suit as Trump (Rung). The remaining 8 cards are then dealt to all seats.
-              </p>
+<!-- Screenshot 2 Card -->
+<div class="bg-surface-container-high rounded-3xl overflow-hidden shadow-xl flex flex-col">
+<div class="p-space-md bg-surface-container flex items-center justify-between">
+<span class="font-title-md text-title-md text-tertiary font-bold">Player Identity &amp; Prestige</span>
+<span class="font-label-sm text-label-sm bg-surface-variant text-on-surface-variant px-2 py-0.5 rounded-full">Profile Hub</span>
+</div>
+<div class="relative w-full aspect-video bg-surface-container-lowest overflow-hidden">
+<img alt="Rung King Player Profile Statistics and Gold Balance" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBoh4I8a9ZbVXyWstmdQgmZ_FJUDYfQgXoqLexlXWaeaZeUFk3FGmBNSAc5Qn6_2UnXZguvpCootZ_wnFZwiTW_0Kts9BFEA-wErzhD55hlc_AF7ARljsRfGnPzHXZ7s81G8iGe1vCkniTpQ5gtVgOQufKSWLRAJ8zEaIL7aJJ8bM7C2LhflZS_jhIjMmG2Bdmfih1-V-VDBUSM399NPSrgQ5xw_bSH00g4ayWy18s4yxCHGi-9UaLvEg">
+</div>
+<div class="p-space-md flex flex-col gap-space-xs">
+<h4 class="font-title-md text-title-md text-on-surface">Career Record &amp; Coin Balance</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Track your Games Won, Games Lost, Win Ratio, and customize prestige avatars with glowing royal frames and unique player UIDs.
+            </p>
 </div>
 </div>
-<!-- Step 3 -->
-<div class="p-6 rounded-2xl bg-surface-container/60 hover:bg-surface-container transition-colors shadow-md flex items-start gap-5">
-<div class="w-12 h-12 rounded-xl bg-primary-container text-on-primary-container font-headline-md text-headline-md flex items-center justify-center shrink-0 font-bold shadow-md">
-              3
-            </div>
-<div class="flex flex-col">
-<span class="font-title-lg text-title-lg text-primary font-bold">Partner Play &amp; Feeding Tricks</span>
-<p class="font-body-md text-body-md text-on-surface-variant mt-1">
-                Always follow suit if you can. If your teammate is clearly securing the trick, throw your smallest card in that suit. Never steal a trick that already belongs to your partner!
-              </p>
+<!-- Screenshot 3 Card -->
+<div class="bg-surface-container-high rounded-3xl overflow-hidden shadow-xl flex flex-col">
+<div class="p-space-md bg-surface-container flex items-center justify-between">
+<span class="font-title-md text-title-md text-secondary-fixed font-bold">How to Play Walkthrough</span>
+<span class="font-label-sm text-label-sm bg-primary-container text-on-primary-container px-2 py-0.5 rounded-full">Academy</span>
 </div>
+<div class="relative w-full aspect-video bg-surface-container-lowest overflow-hidden">
+<img alt="Rung King How to Play Basics and Partner Play Rules" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDoHIRHl08LfhfecasfW6enMmBT-RxcvHrVUmYqoGwpMJ4FhLHSpEQ3gpJ1-1HXM8ngsYIO6GgkEE2vot72MnZnZxdYjsZ7tRVTurR-kAEcVVnQ757-N1UdwemO3ykkyS-A54E6B_fuu4ScwafFiZs3D0oYc0-2PjZSeaunKWT6AZDoBkPXIIqo-A5H16VvXNE4p6bzlt1f3V_kXQ1gqstgoB_8h7i8TsO9jE-q4haX5wADd0jILlrF8A">
 </div>
-<!-- Step 4 -->
-<div class="p-6 rounded-2xl bg-surface-container/60 hover:bg-surface-container transition-colors shadow-md flex items-start gap-5">
-<div class="w-12 h-12 rounded-xl bg-primary-container text-on-primary-container font-headline-md text-headline-md flex items-center justify-center shrink-0 font-bold shadow-md">
-              4
-            </div>
-<div class="flex flex-col">
-<span class="font-title-lg text-title-lg text-primary font-bold">Winning the Sar &amp; The "Coat"</span>
-<p class="font-body-md text-body-md text-on-surface-variant mt-1">
-                The team that captures at least 7 of the 13 Sars wins the round. If one team sweeps all 13 Sars consecutively, they achieve the coveted <strong>Coat</strong> (whitewash) for maximum points!
-              </p>
-</div>
-</div>
-</div>
-<!-- Right: Official Tutorial In-Game Screenshot -->
-<div class="lg:col-span-5 flex flex-col items-center">
-<div class="relative w-full rounded-2xl overflow-hidden shadow-[0_25px_60px_rgba(0,0,0,0.85),0_0_35px_rgba(251,191,36,0.2)] bg-surface-container-high p-2">
-<!-- Screenshot: In-Game How to Play Dialog -->
-<img alt="Rung King Official In-Game How to Play Tutorial Screen" class="w-full h-auto object-cover rounded-xl shadow-inner" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBuh7M3Xm2jIgF3jh5fsgSZ5rAAz8r4iScql0gTmfGn9Jc8bdMYuNwJq16nLoGIxy2UCSQyQ6SWSWkDJH8Rxwg3J1llhWVkPZQwhbjay2OyHzVGNs4vD_LU_6oAQ8fk3tDkzHk_qjmuQTssnXMST-D2KoZcRCS0R5u53lh9VmC8SQt7_JD_SvfvMtsc55MqkXPQ8nb7kjOf1PZx9iaNK5YsMALBb0FHN2p8sJ08xNFaYDIMlsBP3efW"/>
-<div class="p-4 flex items-center justify-between">
-<span class="font-label-md text-label-md text-on-surface font-semibold">Official Court Piece Tutorial</span>
-<span class="font-label-sm text-label-sm text-primary uppercase font-bold tracking-wider">Built-In Guide</span>
-</div>
+<div class="p-space-md flex flex-col gap-space-xs">
+<h4 class="font-title-md text-title-md text-on-surface">Built-in Interactive Rules</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              From absolute novice to Rung Grandmaster. Step-by-step interactive slides guide you through the 4-Player 2-Team strategy.
+            </p>
 </div>
 </div>
 </div>
 </div>
 </section>
-<!-- ========================================== -->
-<!-- 5. PLAYER TESTIMONIALS SECTION             -->
-<!-- ========================================== -->
-<section class="relative w-full py-24 px-margin bg-surface-container-low" id="testimonials">
-<div class="max-w-7xl mx-auto">
-<!-- Section Header -->
-<div class="flex flex-col items-center text-center mb-16">
-<span class="font-label-sm text-label-sm text-primary uppercase tracking-widest font-bold mb-2">Praise from the Sovereign Tables</span>
-<h2 class="font-headline-lg text-headline-lg md:text-[44px] text-primary tracking-tight">
-          Loved by Over Half a Million Card Kings
-        </h2>
-<p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl mt-3">
-          Read what seasoned Court Piece veterans and competitive callers have to say about Rung King.
+<!-- FEATURES BENTO GRID -->
+<section class="w-full py-space-xl bg-surface relative" id="features">
+<div class="max-w-7xl mx-auto px-margin lg:px-margin-desktop">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md mb-space-xl">
+<div class="flex flex-col gap-space-xs max-w-xl">
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-widest font-bold">Elite Gaming Engine</span>
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface">
+            Engineered for Competitive Card Perfection
+          </h2>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-md">
+          Zero latency network netcode, intelligent disconnected safeguards, and rigorous fair-play card shuffling certified by certified RNG algorithms.
         </p>
 </div>
-<!-- Testimonials Grid -->
-<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-<!-- Card 1 -->
-<div class="p-8 rounded-2xl bg-surface-container shadow-xl flex flex-col justify-between relative group hover:bg-surface-container-high transition-colors">
-<div class="flex flex-col gap-4">
-<!-- 5 Golden Stars -->
-<div class="flex items-center gap-1 text-primary-container">
-<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
-<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
-<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
-<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
-<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<!-- Bento Grid -->
+<div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-12 gap-space-lg">
+<!-- Large Card 1 -->
+<div class="lg:col-span-8 bg-surface-container-low p-space-xl rounded-3xl shadow-xl flex flex-col justify-between relative overflow-hidden group">
+<div class="absolute -right-10 -bottom-10 w-72 h-72 bg-secondary-container/10 rounded-full blur-3xl group-hover:scale-125 transition-transform duration-500"></div>
+<div class="relative z-10 flex flex-col gap-space-sm max-w-md">
+<div class="w-12 h-12 rounded-xl bg-secondary-container/20 text-secondary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-[28px]">groups</span>
 </div>
-<p class="font-body-md text-body-md text-on-surface-variant italic leading-relaxed">
-              “The partner AI and online lobby are flawless. It feels exactly like our weekend chai sessions playing Court Piece with cousins back in Lahore. Fluid card animations and no lag!”
+<h3 class="font-headline-md text-headline-md text-on-surface">Real-Time 2v2 Matchmaking</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Find partners in less than 3 seconds. Queue with a friend through unique Room IDs, or enter the solo ladder to be matched with players matching your exact tactical MMR.
             </p>
 </div>
-<div class="flex items-center gap-4 mt-8 pt-6 border-t border-outline-variant/30">
-<div class="w-12 h-12 rounded-full bg-surface-container-highest flex items-center justify-center text-primary font-headline-md text-headline-md font-bold shadow-inner">
-              A
-            </div>
-<div class="flex flex-col">
-<span class="font-title-md text-title-md text-on-surface font-bold">Ali_Baba</span>
-<span class="font-label-sm text-label-sm text-primary uppercase tracking-wider">Diamond Tier Caller</span>
+<div class="mt-space-lg pt-space-md flex flex-wrap items-center gap-space-md relative z-10">
+<div class="flex items-center gap-2 bg-surface-container-high px-space-md py-space-xs rounded-xl shadow-sm">
+<span class="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-ping"></span>
+<span class="font-label-sm text-label-sm text-on-surface">Matchmaking Avg: 2.1s</span>
+</div>
+<div class="flex items-center gap-2 bg-surface-container-high px-space-md py-space-xs rounded-xl shadow-sm">
+<span class="material-symbols-outlined text-primary text-[18px]">verified_user</span>
+<span class="font-label-sm text-label-sm text-on-surface">Certified RNG Shuffler</span>
 </div>
 </div>
 </div>
-<!-- Card 2 -->
-<div class="p-8 rounded-2xl bg-surface-container shadow-xl flex flex-col justify-between relative group hover:bg-surface-container-high transition-colors">
-<div class="flex flex-col gap-4">
-<!-- 5 Golden Stars -->
-<div class="flex items-center gap-1 text-primary-container">
-<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
-<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
-<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
-<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
-<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<!-- Medium Card 2 -->
+<div class="lg:col-span-4 bg-surface-container-low p-space-xl rounded-3xl shadow-xl flex flex-col justify-between relative overflow-hidden">
+<div class="flex flex-col gap-space-sm">
+<div class="w-12 h-12 rounded-xl bg-tertiary/10 text-tertiary flex items-center justify-center">
+<span class="material-symbols-outlined text-[28px]">wifi_protected_setup</span>
 </div>
-<p class="font-body-md text-body-md text-on-surface-variant italic leading-relaxed">
-              “Best Rung app on Android without question! Fast matchmaking, zero lag, and the UI looks like an authentic royal velvet table. The Coat animations are so intensely satisfying.”
+<h3 class="font-headline-md text-headline-md text-on-surface">AI Disconnect Shield</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Never lose your pot over subway tunnels or lost Wi-Fi. Our Grandmaster AI immediately assumes your hand playing conservative optimal strategy until you seamlessly reconnect.
             </p>
 </div>
-<div class="flex items-center gap-4 mt-8 pt-6 border-t border-outline-variant/30">
-<div class="w-12 h-12 rounded-full bg-surface-container-highest flex items-center justify-center text-primary font-headline-md text-headline-md font-bold shadow-inner">
-              D
-            </div>
-<div class="flex flex-col">
-<span class="font-title-md text-title-md text-on-surface font-bold">Desi_Legend</span>
-<span class="font-label-sm text-label-sm text-primary uppercase tracking-wider">Grandmaster</span>
+<div class="mt-space-md p-space-sm bg-surface-container-high rounded-xl flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Reconnection Window</span>
+<span class="font-label-lg text-label-lg text-tertiary">60 Seconds</span>
 </div>
 </div>
+<!-- Medium Card 3 -->
+<div class="lg:col-span-4 bg-surface-container-low p-space-xl rounded-3xl shadow-xl flex flex-col justify-between">
+<div class="flex flex-col gap-space-sm">
+<div class="w-12 h-12 rounded-xl bg-primary/10 text-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[28px]">palette</span>
 </div>
-<!-- Card 3 -->
-<div class="p-8 rounded-2xl bg-surface-container shadow-xl flex flex-col justify-between relative group hover:bg-surface-container-high transition-colors">
-<div class="flex flex-col gap-4">
-<!-- 5 Golden Stars -->
-<div class="flex items-center gap-1 text-primary-container">
-<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
-<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
-<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
-<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
-<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
-</div>
-<p class="font-body-md text-body-md text-on-surface-variant italic leading-relaxed">
-              “Clean interface, no intrusive ads during hands, and genuine card physics. The avatar customization and stat tracking make every single game competitive and rewarding.”
+<h3 class="font-title-lg text-title-lg text-on-surface">Prestige Avatars &amp; Decks</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Unlock royal card backs, customized felt textures, golden crown podiums, and animate quick-emotes to celebrate when partner plays a clutch trump!
             </p>
 </div>
-<div class="flex items-center gap-4 mt-8 pt-6 border-t border-outline-variant/30">
-<div class="w-12 h-12 rounded-full bg-surface-container-highest flex items-center justify-center text-primary font-headline-md text-headline-md font-bold shadow-inner">
-              O
-            </div>
-<div class="flex flex-col">
-<span class="font-title-md text-title-md text-on-surface font-bold">Omer_Star</span>
-<span class="font-label-sm text-label-sm text-primary uppercase tracking-wider">Season 4 Champion</span>
+<div class="flex items-center gap-space-xs mt-space-md">
+<span class="w-8 h-8 rounded-full bg-primary-container flex items-center justify-center text-on-primary-container text-xs font-bold">♠</span>
+<span class="w-8 h-8 rounded-full bg-surface-bright flex items-center justify-center text-error text-xs font-bold">♥</span>
+<span class="w-8 h-8 rounded-full bg-surface-bright flex items-center justify-center text-error text-xs font-bold">♦</span>
+<span class="w-8 h-8 rounded-full bg-surface-bright flex items-center justify-center text-on-surface text-xs font-bold">♣</span>
+</div>
+</div>
+<!-- Large Card 4 -->
+<div class="lg:col-span-8 bg-surface-container-low p-space-xl rounded-3xl shadow-xl flex flex-col justify-between relative overflow-hidden">
+<div class="flex flex-col gap-space-sm max-w-lg">
+<div class="w-12 h-12 rounded-xl bg-primary-container/20 text-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[28px]">trophy</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface">Weekly Championship Leagues</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Climb from Court Recruit to Emperor Tier. Every Sunday, top 2v2 partnerships battle in single-elimination brackets broadcast live in spectator mode with 1,000,000+ coin prize pools.
+            </p>
+</div>
+<div class="grid grid-cols-3 gap-space-sm mt-space-md pt-space-xs">
+<div class="bg-surface-container-high p-space-sm rounded-xl text-center">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Bronze Division</span>
+<div class="font-title-md text-title-md text-primary font-bold">50K Pot</div>
+</div>
+<div class="bg-surface-container-high p-space-sm rounded-xl text-center">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Royal Master</span>
+<div class="font-title-md text-title-md text-tertiary font-bold">250K Pot</div>
+</div>
+<div class="bg-surface-container-high p-space-sm rounded-xl text-center">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Emperor Final</span>
+<div class="font-title-md text-title-md text-secondary-fixed font-bold">1M+ Pot</div>
 </div>
 </div>
 </div>
 </div>
 </div>
 </section>
-<!-- ========================================== -->
-<!-- 6. GAME COMMUNITY BLOGS SECTION            -->
-<!-- ========================================== -->
-<section class="relative w-full py-24 px-margin bg-background" id="blogs">
-<div class="max-w-7xl mx-auto">
-<!-- Section Header -->
-<div class="flex flex-col items-center text-center mb-16">
-<div class="flex items-center gap-3 text-primary-container mb-2">
-<div class="w-12 h-[1px] bg-gradient-to-r from-transparent to-primary-container"></div>
-<span class="font-label-sm text-label-sm uppercase tracking-widest font-bold">News &amp; Strategy</span>
-<div class="w-12 h-[1px] bg-gradient-to-l from-transparent to-primary-container"></div>
+<!-- COIN POOL & STAKES SELECTOR -->
+<section class="w-full py-space-xl bg-surface-container-lowest relative overflow-hidden" id="coin-pool">
+<div class="max-w-7xl mx-auto px-margin lg:px-margin-desktop relative z-10">
+<div class="flex flex-col items-center text-center gap-space-xs max-w-2xl mx-auto mb-space-xl">
+<div class="inline-flex items-center gap-space-xs text-primary font-bold">
+<span class="material-symbols-outlined">paid</span>
+<span class="font-label-sm text-label-sm uppercase tracking-widest">Royal Coin Economy</span>
 </div>
-<h2 class="font-headline-lg text-headline-lg md:text-[44px] text-primary tracking-tight">
-          Tactics, Updates &amp; Community Chronicles
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface">
+          Select Your Arena Stakes
         </h2>
-<p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl mt-3">
-          Sharpen your mental game with strategy masterclasses and stay informed on upcoming tournaments.
+<p class="font-body-md text-body-md text-on-surface-variant">
+          Enter tables matching your courage and coin purse. Receive 20,000 free coins on initial registration and claim free daily wheel spins.
         </p>
 </div>
-<!-- 3 Blog Articles -->
-<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-<!-- Article 1 -->
-<article class="p-6 rounded-2xl bg-surface-container/70 backdrop-blur-md shadow-xl flex flex-col justify-between hover:bg-surface-container-high transition-all group">
-<div class="flex flex-col gap-3">
+<!-- Coin Stakes Cards -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-space-lg mb-space-xl">
+<!-- Tier 1 -->
+<div class="bg-surface-container rounded-3xl p-space-lg shadow-xl flex flex-col justify-between hover:bg-surface-container-high transition-colors">
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-sm text-label-sm text-outline uppercase font-bold">Beginner's Courtyard</span>
+<h3 class="font-headline-md text-headline-md text-on-surface">500 Coins</h3>
+<p class="font-body-md text-body-md text-on-surface-variant pt-space-xs">
+              Casual low-risk tables ideal for practicing Rung calling and partner unblocking strategies.
+            </p>
+</div>
+<div class="pt-space-lg flex flex-col gap-space-sm">
 <div class="flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm">
-<span class="px-2.5 py-1 rounded bg-secondary-container text-secondary font-semibold uppercase">Strategy</span>
-<span>4 min read</span>
+<span>Prize Pool</span>
+<span class="text-primary font-bold">1,800 Coins</span>
 </div>
-<h3 class="font-title-lg text-title-lg text-primary font-bold group-hover:text-primary-container transition-colors mt-2">
-              5 Essential Partner Conventions Every Rung Player Must Master
-            </h3>
-<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-3">
-              How to communicate suit preference through your second-round discards without speaking. Learn the subtle signals that turn good duos into untouchable champions.
+<a class="w-full py-space-sm bg-surface-container-highest hover:bg-secondary-container hover:text-on-secondary-container rounded-xl text-center font-label-lg text-label-lg transition-colors" href="#download">
+              Play Table
+            </a>
+</div>
+</div>
+<!-- Tier 2 (Referenced from Screenshot 1) -->
+<div class="bg-gradient-to-b from-surface-container-high to-surface-container rounded-3xl p-space-lg shadow-[0_0_25px_rgba(245,166,35,0.2)] flex flex-col justify-between relative transform lg:-translate-y-2">
+<div class="absolute -top-3 left-1/2 -translate-x-1/2 bg-primary text-on-primary font-label-sm text-[10px] uppercase font-bold px-3 py-1 rounded-full shadow-md">
+            Most Popular
+          </div>
+<div class="flex flex-col gap-space-xs pt-space-xs">
+<span class="font-label-sm text-label-sm text-primary uppercase font-bold">Silver Arena</span>
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[28px]">toll</span>
+<h3 class="font-headline-md text-headline-md text-primary font-bold">2,000 Coins</h3>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant pt-space-xs">
+              As seen in standard competitive ranked matchmaking. Fast-paced action with active trick bonuses.
             </p>
 </div>
-<div class="mt-6 flex items-center justify-between font-label-md text-label-md text-primary">
-<span>Read Masterclass</span>
-<span class="material-symbols-outlined text-[18px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
+<div class="pt-space-lg flex flex-col gap-space-sm">
+<div class="flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm">
+<span>Prize Pool</span>
+<span class="text-primary font-bold">7,200 Coins</span>
+</div>
+<a class="w-full py-space-sm bg-gradient-to-r from-primary-fixed to-primary-container text-on-primary-container rounded-xl text-center font-label-lg text-label-lg hover:brightness-110 shadow-md transition-all font-bold" href="#download">
+              Enter Silver Arena
+            </a>
+</div>
+</div>
+<!-- Tier 3 -->
+<div class="bg-surface-container rounded-3xl p-space-lg shadow-xl flex flex-col justify-between hover:bg-surface-container-high transition-colors">
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-sm text-label-sm text-tertiary-fixed-dim uppercase font-bold">Gold VIP Chamber</span>
+<h3 class="font-headline-md text-headline-md text-on-surface">10,000 Coins</h3>
+<p class="font-body-md text-body-md text-on-surface-variant pt-space-xs">
+              High-tier tacticians only. Mandatory 12-second turn clock to challenge rapid decision-making.
+            </p>
+</div>
+<div class="pt-space-lg flex flex-col gap-space-sm">
+<div class="flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm">
+<span>Prize Pool</span>
+<span class="text-primary font-bold">36,000 Coins</span>
+</div>
+<a class="w-full py-space-sm bg-surface-container-highest hover:bg-secondary-container hover:text-on-secondary-container rounded-xl text-center font-label-lg text-label-lg transition-colors" href="#download">
+              Play Table
+            </a>
+</div>
+</div>
+<!-- Tier 4 -->
+<div class="bg-surface-container rounded-3xl p-space-lg shadow-xl flex flex-col justify-between hover:bg-surface-container-high transition-colors">
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-sm text-label-sm text-secondary uppercase font-bold">Emperor High Stakes</span>
+<h3 class="font-headline-md text-headline-md text-on-surface">50,000+ Coins</h3>
+<p class="font-body-md text-body-md text-on-surface-variant pt-space-xs">
+              Exclusive lounge with spectator broadcast rights. Win to immortalize your club in the Hall of Kings.
+            </p>
+</div>
+<div class="pt-space-lg flex flex-col gap-space-sm">
+<div class="flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm">
+<span>Prize Pool</span>
+<span class="text-primary font-bold">180,000+ Coins</span>
+</div>
+<a class="w-full py-space-sm bg-surface-container-highest hover:bg-secondary-container hover:text-on-secondary-container rounded-xl text-center font-label-lg text-label-lg transition-colors" href="#download">
+              Play Table
+            </a>
+</div>
+</div>
+</div>
+<!-- Daily Bonus & Coin Rewards Banner -->
+<div class="w-full bg-gradient-to-r from-surface-container-high via-surface-container to-surface-container-high rounded-3xl p-space-lg md:p-space-xl flex flex-col md:flex-row items-center justify-between gap-space-lg shadow-xl">
+<div class="flex items-center gap-space-md">
+<div class="w-16 h-16 rounded-2xl bg-gradient-to-tr from-primary to-primary-container flex items-center justify-center shadow-[0_0_20px_rgba(245,166,35,0.5)]">
+<span class="material-symbols-outlined text-[36px] text-on-primary-container">redeem</span>
+</div>
+<div class="flex flex-col">
+<span class="font-headline-md text-headline-md text-on-surface">Welcome Grant: 20,000 Free Coins</span>
+<span class="font-body-md text-body-md text-on-surface-variant">Plus daily lucky wheel spin bonuses, streak rewards, and level-up chests.</span>
+</div>
+</div>
+<a class="px-space-xl py-space-sm rounded-xl font-label-lg text-label-lg bg-surface-container-lowest text-primary hover:bg-surface-tint hover:text-on-primary transition-all whitespace-nowrap shadow-md" href="#download">
+          Claim Initial Bounty
+        </a>
+</div>
+</div>
+</section>
+<!-- STRATEGY BLOG & COURT GUIDES -->
+<section class="w-full py-space-xl bg-surface relative" id="blog">
+<div class="max-w-7xl mx-auto px-margin lg:px-margin-desktop">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md mb-space-xl">
+<div class="flex flex-col gap-space-xs max-w-xl">
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-widest font-bold">Rung Academy</span>
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface">
+            Strategy &amp; Grandmaster Insights
+          </h2>
+</div>
+<a class="inline-flex items-center gap-1 text-primary font-label-lg text-label-lg hover:underline" href="#blog">
+<span>Read All Guides</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-lg">
+<!-- Article 1 -->
+<article class="bg-surface-container-low rounded-3xl overflow-hidden shadow-lg flex flex-col group hover:-translate-y-1 transition-transform">
+<div class="relative w-full h-48 bg-surface-container-high overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Close-up high luxury card table showing golden ace of spades card next to royal poker chips with soft cinematic blue lighting in an imperial parlor" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBLOS3EMyViU1Lz8A4mgj_aRMrLDDDaV09VQiA7how0wv1QSyMJwqP7X0zNDK6DpV4_Q79BZk6cmTc2gdV6baOR0tyNOAsYoztalDWcz-_KdnpHK6cpdZpleHfrwDPFWSV-hniSJofmv8gO1eeetx-Hh5ohYEUHFtoT-4_uy_To_Wm5CUXlKlsAPZEDF5GxJRl8NVQdD2IwK1SqwXO_5T7LzfScKwpg_djW1I9me-34">
+<span class="absolute top-3 left-3 bg-surface-container-lowest/80 backdrop-blur-md text-primary font-label-sm text-[11px] px-2.5 py-1 rounded-full">TACTICS</span>
+</div>
+<div class="p-space-lg flex flex-col justify-between flex-1 gap-space-md">
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-sm text-label-sm text-outline">5 min read • Strategy Team</span>
+<h3 class="font-title-lg text-title-lg text-on-surface group-hover:text-primary transition-colors">
+                Mastering Partner Synergy: When to Play Small in Suit
+              </h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                Feeding your partner is the supreme commandment of Court Piece. Discover why you should never waste high honors when partner is already leading.
+              </p>
+</div>
+<a class="font-label-md text-label-sm text-tertiary inline-flex items-center gap-1 font-bold" href="#">
+              Read Masterclass →
+            </a>
 </div>
 </article>
 <!-- Article 2 -->
-<article class="p-6 rounded-2xl bg-surface-container/70 backdrop-blur-md shadow-xl flex flex-col justify-between hover:bg-surface-container-high transition-all group">
-<div class="flex flex-col gap-3">
-<div class="flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm">
-<span class="px-2.5 py-1 rounded bg-primary-container/20 text-primary-container font-semibold uppercase">Advanced Play</span>
-<span>6 min read</span>
+<article class="bg-surface-container-low rounded-3xl overflow-hidden shadow-lg flex flex-col group hover:-translate-y-1 transition-transform">
+<div class="relative w-full h-48 bg-surface-container-high overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Strategic card hand of hearts and diamonds fanned out over a navy velvet table with golden analytical diagram lines representing trump probability" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDVz3iAa3s6vsojZ7rQUxqs9JV0xZP9xnJ_WbSC6z7b06UMGRK62YO4Dy_kszXgplkw_86ydqUy5Ha1I4hHAvCHta_jkQHby-O2goRzobHp066ZVQEAX1WigZnKMhAF4htlwsWlP0XGTC9a-xCPCSrW_zJtZhBm2_jXi4Mcv0iyHvnnvcXRZTR1xqRHGyRvXV-cAgKytFPfmcfMXy62rtLd7B4sh8f1srreRfX53S_V">
+<span class="absolute top-3 left-3 bg-surface-container-lowest/80 backdrop-blur-md text-tertiary-fixed-dim font-label-sm text-[11px] px-2.5 py-1 rounded-full">MATHEMATICS</span>
 </div>
-<h3 class="font-title-lg text-title-lg text-primary font-bold group-hover:text-primary-container transition-colors mt-2">
-              The Art of the Single-Card Trump Call: When to Gamble on an Ace
-            </h3>
-<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-3">
-              Calling Rung with only one high honor card is daring—yet in competitive play, it can completely disrupt opposing trick distribution. Here is the mathematical breakdown.
-            </p>
+<div class="p-space-lg flex flex-col justify-between flex-1 gap-space-md">
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-sm text-label-sm text-outline">7 min read • Lead Analyst</span>
+<h3 class="font-title-lg text-title-lg text-on-surface group-hover:text-primary transition-colors">
+                How to Choose the Winning Rung: Probability Guide
+              </h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                Should you call trump on 3 high honors or 4 low suits? We break down the statistical win percentage of the initial 5 cards.
+              </p>
 </div>
-<div class="mt-6 flex items-center justify-between font-label-md text-label-md text-primary">
-<span>Read Masterclass</span>
-<span class="material-symbols-outlined text-[18px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
+<a class="font-label-md text-label-sm text-tertiary inline-flex items-center gap-1 font-bold" href="#">
+              Read Masterclass →
+            </a>
 </div>
 </article>
 <!-- Article 3 -->
-<article class="p-6 rounded-2xl bg-surface-container/70 backdrop-blur-md shadow-xl flex flex-col justify-between hover:bg-surface-container-high transition-all group">
-<div class="flex flex-col gap-3">
-<div class="flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm">
-<span class="px-2.5 py-1 rounded bg-tertiary-container/20 text-tertiary font-semibold uppercase">Community</span>
-<span>3 min read</span>
+<article class="bg-surface-container-low rounded-3xl overflow-hidden shadow-lg flex flex-col group hover:-translate-y-1 transition-transform">
+<div class="relative w-full h-48 bg-surface-container-high overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Golden esports championship trophy surrounded by high quality glowing playing cards and neon cyan victory sparks" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAmQa5uEhR1RtnL7JXIyBi2Thbz8iyFS3tR_LjPxOZTAPz9MSvetWCULy90ZnpwTwHDYIRNjPJqlJeVVVlHbfRiWo_4XPzxZofD8MDFOm7kbiQaLhXRDcYoGDhLQynchd7y0ymmzSXf-ih02GetkqxnCk8g825gmty7T66dkzZP49doVYHFFfDYcJIz7t4bb9tq7371em1byC-jkpy_mRtnj74HaIRDTQxbzzxW7Xk0">
+<span class="absolute top-3 left-3 bg-surface-container-lowest/80 backdrop-blur-md text-secondary font-label-sm text-[11px] px-2.5 py-1 rounded-full">ESPORTS</span>
 </div>
-<h3 class="font-title-lg text-title-lg text-primary font-bold group-hover:text-primary-container transition-colors mt-2">
-              Season 5 Royale Championship Announced: $10,000 Chip Pool &amp; Crowns
-            </h3>
-<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-3">
-              Mark your calendars! The next sovereign tournament kicks off next Friday with tiered entry gates, exclusive avatars, and special royal room baizes.
-            </p>
+<div class="p-space-lg flex flex-col justify-between flex-1 gap-space-md">
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-sm text-label-sm text-outline">4 min read • Tournament Ops</span>
+<h3 class="font-title-lg text-title-lg text-on-surface group-hover:text-primary transition-colors">
+                Season 4 Royal Championship: Prize Pool &amp; Format
+              </h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                Over 10,000,000 Coins and exclusive physical championship rings up for grabs in this month's double-elimination bracket.
+              </p>
 </div>
-<div class="mt-6 flex items-center justify-between font-label-md text-label-md text-primary">
-<span>Read Masterclass</span>
-<span class="material-symbols-outlined text-[18px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
+<a class="font-label-md text-label-sm text-tertiary inline-flex items-center gap-1 font-bold" href="#">
+              Read Masterclass →
+            </a>
 </div>
 </article>
 </div>
 </div>
 </section>
-<!-- ========================================== -->
-<!-- FINAL CALL-TO-ACTION BANNER                -->
-<!-- ========================================== -->
-<section class="relative w-full py-20 px-margin bg-gradient-to-t from-surface-container-lowest to-surface-container-low overflow-hidden">
-<div class="absolute inset-0 bg-primary-container/5 pointer-events-none"></div>
-<div class="max-w-5xl mx-auto rounded-3xl p-10 sm:p-14 bg-gradient-to-br from-surface-container-high via-surface-container to-surface-container-lowest shadow-[0_20px_60px_rgba(0,0,0,0.8),0_0_40px_rgba(251,191,36,0.25)] flex flex-col items-center text-center relative z-10">
-<div class="w-16 h-16 rounded-2xl bg-surface-container-lowest flex items-center justify-center text-primary-container shadow-xl mb-6">
-<span class="material-symbols-outlined text-[36px]" style="font-variation-settings: 'FILL' 1;">military_tech</span>
+<!-- COMMUNITY & CLUBS -->
+<section class="w-full py-space-xl bg-surface-container-lowest relative" id="community">
+<div class="max-w-7xl mx-auto px-margin lg:px-margin-desktop">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-center">
+<div class="lg:col-span-6 flex flex-col gap-space-md">
+<div class="inline-flex items-center gap-space-xs text-primary">
+<span class="material-symbols-outlined">diversity_3</span>
+<span class="font-label-sm text-label-sm uppercase tracking-widest font-bold">The Royal Court Guilds</span>
 </div>
-<h2 class="font-headline-lg text-headline-lg md:text-[44px] text-primary tracking-tight max-w-2xl leading-tight">
-        Ready to Claim Your Crown at the Card Table?
-      </h2>
-<p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl mt-4 mb-8">
-        Join over 500,000 trick-taking tacticians. Download Rung King for free on Google Play and claim your 20,000 welcome chips immediately.
-      </p>
-<a class="inline-flex items-center gap-space-md px-10 py-5 rounded-2xl bg-gradient-to-r from-primary-container via-surface-tint to-primary-fixed-dim text-on-primary-container font-label-lg text-label-lg uppercase tracking-wider font-bold shadow-[0_0_35px_rgba(251,191,36,0.6)] hover:shadow-[0_0_55px_rgba(251,191,36,0.9)] hover:scale-105 active:scale-95 transition-all duration-300" href="https://play.google.com/store" rel="noopener noreferrer" target="_blank">
-<div class="w-9 h-9 rounded-lg bg-surface-container-lowest flex items-center justify-center text-primary-container">
-<span class="material-symbols-outlined text-[24px]">play_arrow</span>
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface">
+            Form Clans. Chat in Discord. Compete as One.
+          </h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Connect with over 100,000 active Court Piece enthusiasts. Create private club tables with custom rules (Single Sar, Double Sar, Hidden Hokm, or Ace Rule), share room codes, and strategize in voice lounges.
+          </p>
+<div class="flex flex-col gap-space-sm pt-space-xs">
+<div class="flex items-center gap-space-sm">
+<div class="w-6 h-6 rounded-full bg-primary/20 text-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[16px]">check</span>
 </div>
-<div class="flex flex-col text-left">
-<span class="font-label-sm text-label-sm leading-none opacity-80 uppercase tracking-widest">Free Download</span>
-<span class="font-title-md text-title-md leading-tight text-on-primary-container font-bold">Get Rung King Free on Google Play</span>
+<span class="font-body-md text-body-md text-on-surface">Custom private lobbies with 4-digit passcodes</span>
 </div>
+<div class="flex items-center gap-space-sm">
+<div class="w-6 h-6 rounded-full bg-primary/20 text-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[16px]">check</span>
+</div>
+<span class="font-body-md text-body-md text-on-surface">Club leaderboards and weekly treasury distributions</span>
+</div>
+<div class="flex items-center gap-space-sm">
+<div class="w-6 h-6 rounded-full bg-primary/20 text-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[16px]">check</span>
+</div>
+<span class="font-body-md text-body-md text-on-surface">Official community scrims hosted weekly</span>
+</div>
+</div>
+<div class="pt-space-sm flex flex-wrap gap-space-md">
+<a class="inline-flex items-center gap-space-sm px-space-lg py-space-md rounded-xl bg-secondary-container text-on-secondary-container font-label-lg text-label-lg hover:brightness-110 shadow-lg transition-all" href="https://discord.com" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[20px]">forum</span>
+<span>Join Discord Arena</span>
 </a>
-<!-- Quick Trust Badges -->
-<div class="flex items-center gap-6 mt-8 text-on-surface-variant font-label-sm text-label-sm">
-<div class="flex items-center gap-1.5">
-<span class="material-symbols-outlined text-tertiary text-[16px]">check_circle</span>
-<span>Zero Ads During Live Play</span>
+<a class="inline-flex items-center gap-space-sm px-space-lg py-space-md rounded-xl bg-surface-container-high text-on-surface font-label-lg text-label-lg hover:bg-surface-variant transition-all" href="https://telegram.org" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-tertiary text-[20px]">send</span>
+<span>Telegram Group</span>
+</a>
 </div>
-<div class="flex items-center gap-1.5">
-<span class="material-symbols-outlined text-tertiary text-[16px]">check_circle</span>
-<span>100% Certified RNG</span>
+</div>
+<!-- Live Guild Activity Card -->
+<div class="lg:col-span-6">
+<div class="bg-surface-container-low p-space-lg rounded-3xl shadow-2xl flex flex-col gap-space-md">
+<div class="flex items-center justify-between pb-space-sm">
+<div class="flex items-center gap-space-xs">
+<span class="w-3 h-3 rounded-full bg-emerald-400"></span>
+<span class="font-title-md text-title-md text-on-surface font-bold">Top Performing Clubs</span>
+</div>
+<span class="font-label-sm text-label-sm text-outline">SEASON 4</span>
+</div>
+<!-- Club Rows -->
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between p-space-sm rounded-xl bg-surface-container-high">
+<div class="flex items-center gap-space-sm">
+<span class="font-headline-md text-headline-md text-primary font-bold w-6">1</span>
+<div class="flex flex-col">
+<span class="font-title-md text-title-md text-on-surface">Lahore Royal Aces</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">50/50 Members • 94.2% Win Rate</span>
+</div>
+</div>
+<span class="font-label-lg text-label-lg text-primary font-bold">4.8M Pts</span>
+</div>
+<div class="flex items-center justify-between p-space-sm rounded-xl bg-surface-container-high">
+<div class="flex items-center gap-space-sm">
+<span class="font-headline-md text-headline-md text-secondary font-bold w-6">2</span>
+<div class="flex flex-col">
+<span class="font-title-md text-title-md text-on-surface">Tehran Hokm Kings</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">49/50 Members • 91.8% Win Rate</span>
+</div>
+</div>
+<span class="font-label-lg text-label-lg text-secondary font-bold">3.9M Pts</span>
+</div>
+<div class="flex items-center justify-between p-space-sm rounded-xl bg-surface-container-high">
+<div class="flex items-center gap-space-sm">
+<span class="font-headline-md text-headline-md text-tertiary-fixed-dim font-bold w-6">3</span>
+<div class="flex flex-col">
+<span class="font-title-md text-title-md text-on-surface">Delhi Darbar 2v2</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">50/50 Members • 88.5% Win Rate</span>
+</div>
+</div>
+<span class="font-label-lg text-label-lg text-tertiary-fixed-dim font-bold">3.2M Pts</span>
+</div>
+</div>
+<div class="p-space-sm rounded-xl bg-surface-container flex items-center justify-between text-on-surface-variant text-sm">
+<span>Your Guild Ranking: <strong class="text-on-surface">Unranked</strong></span>
+<a class="text-primary font-bold hover:underline" href="#download">Create a Guild +</a>
+</div>
+</div>
 </div>
 </div>
 </div>
 </section>
-</div></main><footer class="w-full bg-surface-container-lowest py-space-xl relative z-20 shadow-[0_-8px_32px_rgba(5,13,35,0.8)]"><div class="max-w-7xl mx-auto px-margin flex flex-col md:flex-row items-center justify-between gap-space-lg"><div class="flex items-center gap-space-md"><img alt="Rung King Royal Logo" class="h-8 w-auto object-contain opacity-80" src="https://lh3.googleusercontent.com/aida/ALJJyrC-dV3Vmg_MjIGy90joH7XSJz7NQVQ3i8EALXLkBvsXeoQ_G2hBOuFLW61nfzZ4YxpnYyYGp2LPwtwZqJ3ViKttIPjjY6t1YJJkb9WhjJP2SQcX27LEQOc4g-bT2KN5fPyjcQg0l3wYJEZlWbqM04gaUHOlJonsVI34FuuH2eC8_KhONlBelKZJqzc8mQ00W2Gd5R_ui9pRkJu1gWru5fUHBBUioEMx4WknZp6MozQ"/><div class="flex flex-col"><span class="font-title-md text-title-md text-primary">Rung King</span><span class="font-label-sm text-label-sm text-on-surface-variant">© 2024 High-Stakes Sovereign Court. All rights reserved.</span></div></div><div class="flex items-center gap-space-lg"><a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" data-path="privacy-policy" href="#">Privacy Policy</a><a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" data-path="terms-of-service" href="#">Terms of Service</a><a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" data-path="fair-play" href="#">Fair Play Certification</a></div></div></footer></body></html>
+<!-- PLAYER REVIEWS -->
+<section class="w-full py-space-xl bg-surface relative" id="reviews">
+<div class="max-w-7xl mx-auto px-margin lg:px-margin-desktop">
+<div class="flex flex-col items-center text-center gap-space-xs max-w-2xl mx-auto mb-space-xl">
+<div class="flex items-center gap-1 text-primary">
+<span class="material-symbols-outlined text-[24px]">star</span>
+<span class="material-symbols-outlined text-[24px]">star</span>
+<span class="material-symbols-outlined text-[24px]">star</span>
+<span class="material-symbols-outlined text-[24px]">star</span>
+<span class="material-symbols-outlined text-[24px]">star</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface">
+          Endorsed by True Court Masters
+        </h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+          Over 45,000 five-star ratings across Apple App Store and Google Play.
+        </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-lg">
+<!-- Review 1 -->
+<div class="bg-surface-container-low p-space-lg rounded-3xl shadow-xl flex flex-col justify-between gap-space-md">
+<div class="flex flex-col gap-space-xs">
+<div class="flex text-primary">
+<span class="material-symbols-outlined text-[18px]">star</span>
+<span class="material-symbols-outlined text-[18px]">star</span>
+<span class="material-symbols-outlined text-[18px]">star</span>
+<span class="material-symbols-outlined text-[18px]">star</span>
+<span class="material-symbols-outlined text-[18px]">star</span>
+</div>
+<h3 class="font-title-md text-title-md text-on-surface">"Finally, an authentic Hokm simulator!"</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Most card games mess up partner priority and trump calling. Rung King gets every nuance correct: the 5-card call, the Sar calculation, and the smooth fanning animation.
+            </p>
+</div>
+<div class="flex items-center gap-space-sm pt-space-xs">
+<div class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center font-bold text-primary">FA</div>
+<div class="flex flex-col">
+<span class="font-title-md text-title-md text-on-surface">Farhad Ansari</span>
+<span class="font-label-sm text-label-sm text-outline">Verified Player • 420 Hours</span>
+</div>
+</div>
+</div>
+<!-- Review 2 -->
+<div class="bg-surface-container-low p-space-lg rounded-3xl shadow-xl flex flex-col justify-between gap-space-md">
+<div class="flex flex-col gap-space-xs">
+<div class="flex text-primary">
+<span class="material-symbols-outlined text-[18px]">star</span>
+<span class="material-symbols-outlined text-[18px]">star</span>
+<span class="material-symbols-outlined text-[18px]">star</span>
+<span class="material-symbols-outlined text-[18px]">star</span>
+<span class="material-symbols-outlined text-[18px]">star</span>
+</div>
+<h3 class="font-title-md text-title-md text-on-surface">"The Reconnect Shield saved my table."</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Was playing in a 10K coin pool and my router reset. Thought my coins were gone, but reconnected 40 seconds later and the AI had maintained our 4-Sar lead. Outstanding design.
+            </p>
+</div>
+<div class="flex items-center gap-space-sm pt-space-xs">
+<div class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center font-bold text-tertiary">ZK</div>
+<div class="flex flex-col">
+<span class="font-title-md text-title-md text-on-surface">Zainab Khan</span>
+<span class="font-label-sm text-label-sm text-outline">Verified Player • Emperor Tier</span>
+</div>
+</div>
+</div>
+<!-- Review 3 -->
+<div class="bg-surface-container-low p-space-lg rounded-3xl shadow-xl flex flex-col justify-between gap-space-md">
+<div class="flex flex-col gap-space-xs">
+<div class="flex text-primary">
+<span class="material-symbols-outlined text-[18px]">star</span>
+<span class="material-symbols-outlined text-[18px]">star</span>
+<span class="material-symbols-outlined text-[18px]">star</span>
+<span class="material-symbols-outlined text-[18px]">star</span>
+<span class="material-symbols-outlined text-[18px]">star</span>
+</div>
+<h3 class="font-title-md text-title-md text-on-surface">"Royal luxury feel, no cheap popups."</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              The dark sapphire table and gold accents look like high-stakes Monte Carlo. UI is clean, matchmaking is snappy, and the tutorial taught my cousins how to play in 10 minutes.
+            </p>
+</div>
+<div class="flex items-center gap-space-sm pt-space-xs">
+<div class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center font-bold text-secondary">RM</div>
+<div class="flex flex-col">
+<span class="font-title-md text-title-md text-on-surface">Rashid Malik</span>
+<span class="font-label-sm text-label-sm text-outline">Verified Player • Club Leader</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- DOWNLOAD / FINAL CTA BANNER -->
+<section class="w-full py-space-xl bg-gradient-to-b from-surface via-surface-container-lowest to-surface-container-lowest relative overflow-hidden" id="download">
+<div class="max-w-6xl mx-auto px-margin lg:px-margin-desktop">
+<div class="relative rounded-3xl bg-gradient-to-r from-surface-container-high via-surface-container to-surface-container-high p-space-lg md:p-space-xl shadow-[0_20px_50px_rgba(0,0,0,0.6)] overflow-hidden flex flex-col items-center text-center gap-space-md">
+<!-- Glowing background orbs -->
+<div class="absolute -top-24 left-1/4 w-80 h-80 bg-primary-container/20 rounded-full blur-3xl pointer-events-none"></div>
+<div class="absolute -bottom-24 right-1/4 w-80 h-80 bg-secondary-container/20 rounded-full blur-3xl pointer-events-none"></div>
+<div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-primary-fixed to-primary-container flex items-center justify-center shadow-[0_0_24px_rgba(245,166,35,0.4)]">
+<span class="material-symbols-outlined text-on-primary-container text-[36px]">military_tech</span>
+</div>
+<div class="flex flex-col gap-space-xs max-w-xl">
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface">
+            Claim Your Seat at the Sovereign Table
+          </h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Download Rung King today. Receive 20,000 Coins instantly and challenge world masters in Court Piece.
+          </p>
+</div>
+<!-- Download Buttons -->
+<div class="flex flex-wrap items-center justify-center gap-space-md pt-space-xs">
+<a class="flex items-center gap-space-sm px-space-lg py-space-sm rounded-xl bg-surface-container-lowest hover:bg-surface-tint hover:text-on-primary text-on-surface transition-all shadow-md" href="#">
+<span class="material-symbols-outlined text-[28px] text-tertiary">phone_iphone</span>
+<div class="flex flex-col text-left">
+<span class="font-label-sm text-[10px] uppercase text-on-surface-variant leading-tight">Available on the</span>
+<span class="font-title-md text-title-md font-bold leading-tight">App Store</span>
+</div>
+</a>
+<a class="flex items-center gap-space-sm px-space-lg py-space-sm rounded-xl bg-surface-container-lowest hover:bg-surface-tint hover:text-on-primary text-on-surface transition-all shadow-md" href="#">
+<span class="material-symbols-outlined text-[28px] text-primary">smart_display</span>
+<div class="flex flex-col text-left">
+<span class="font-label-sm text-[10px] uppercase text-on-surface-variant leading-tight">Get it on</span>
+<span class="font-title-md text-title-md font-bold leading-tight">Google Play</span>
+</div>
+</a>
+</div>
+<div class="flex items-center gap-space-md pt-space-xs text-on-surface-variant font-label-sm text-label-sm">
+<span>• Free Download</span>
+<span>• No Ads During Active Hands</span>
+<span>• Cross-Platform Play</span>
+</div>
+</div>
+</div>
+</section>
+<!-- INTERACTIVE HOW TO PLAY MODAL (Replicating Screenshot 3 Style) -->
+<div aria-modal="true" role="dialog" aria-label="How to play" class="fixed inset-0 z-[60] bg-black/80 backdrop-blur-md flex items-center justify-center p-4 hidden" id="rules-modal">
+<div class="relative w-full max-w-xl bg-gradient-to-br from-surface-container-high to-surface-container-lowest rounded-3xl p-space-lg md:p-space-xl shadow-2xl flex flex-col gap-space-md">
+<!-- Close Button -->
+<button class="absolute top-4 right-4 w-9 h-9 rounded-full bg-error/20 hover:bg-error text-error hover:text-on-error flex items-center justify-center transition-all" aria-label="Close" id="rules-close" type="button">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+<!-- Modal Header -->
+<div class="flex items-center gap-space-sm">
+<div class="w-10 h-10 rounded-xl bg-surface-container-high flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[24px]">style</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-widest font-bold">How To Play</span>
+<h3 class="font-headline-md text-headline-md text-on-surface" id="rules-title">The Basics</h3>
+</div>
+</div>
+<!-- Stepper Indicator -->
+<div class="flex items-center gap-1.5 py-1" id="rules-steps">
+<div class="h-1.5 w-6 rounded-full bg-primary"></div>
+<div class="h-1.5 w-2 rounded-full bg-surface-variant"></div>
+<div class="h-1.5 w-2 rounded-full bg-surface-variant"></div>
+<div class="h-1.5 w-2 rounded-full bg-surface-variant"></div>
+<div class="h-1.5 w-2 rounded-full bg-surface-variant"></div>
+</div>
+<!-- Rules Content as in Screenshot 3 -->
+<div class="flex flex-col gap-space-md py-space-xs text-on-surface-variant" id="rules-body">
+<div class="flex items-start gap-space-sm">
+<div class="w-2.5 h-2.5 rounded-full bg-primary mt-2 flex-shrink-0"></div>
+<div class="flex flex-col">
+<strong class="text-on-surface font-title-md text-title-md">4 Players, 2 Teams</strong>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">
+              You (bottom) &amp; the player across (top) are partners. Left &amp; right are the rival team. You never see each other's cards — coordinate through trick plays only!
+            </p>
+</div>
+</div>
+<div class="flex items-start gap-space-sm">
+<div class="w-2.5 h-2.5 rounded-full bg-primary mt-2 flex-shrink-0"></div>
+<div class="flex flex-col">
+<div class="flex items-center gap-1 text-on-surface font-title-md text-title-md">
+<strong>Partner Play</strong>
+<span class="text-error text-sm">♥</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">
+              Feed your partner: if they are currently winning the trick, play your smallest card in suit. Don't waste high cards stealing their tricks!
+            </p>
+</div>
+</div>
+</div>
+<!-- Modal Footer CTA -->
+<button class="w-full py-space-md rounded-xl font-label-lg text-label-lg uppercase tracking-wider bg-gradient-to-r from-primary-fixed via-primary-container to-surface-tint text-on-primary-container shadow-lg hover:brightness-110 active:scale-95 transition-all font-bold" id="rules-next" type="button">
+        NEXT →
+      </button>
+</div>
+</div>
+</div></main><footer class="w-full bg-surface-container-lowest text-on-surface-variant mt-space-xl"><div class="max-w-7xl mx-auto px-margin lg:px-margin-desktop py-space-xl"><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-space-xl mb-space-xl"><div class="lg:col-span-4 flex flex-col gap-space-md"><div class="flex items-center gap-space-sm"><div class="w-9 h-9 rounded-lg bg-gradient-to-br from-primary-fixed to-primary-container flex items-center justify-center shadow-[0_0_12px_rgba(245,166,35,0.3)]"><span class="material-symbols-outlined text-on-primary-container text-[20px]">military_tech</span></div><span class="font-headline-md text-headline-md tracking-wider uppercase text-primary">Rung King</span></div><p class="font-body-md text-body-md text-on-surface-variant max-w-sm">The definitive mobile Court Piece (Rung/Hokm) competitive arena. Command the court, claim your sars, and reign supreme across global tables.</p><div class="flex items-center gap-space-md pt-space-xs"><a aria-label="Arena Discord" class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center text-on-surface-variant hover:bg-secondary-container hover:text-on-secondary-container transition-all" href="#"><span class="material-symbols-outlined text-[20px]">forum</span></a><a aria-label="Global Ranking Broadcast" class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center text-on-surface-variant hover:bg-secondary-container hover:text-on-secondary-container transition-all" href="#"><span class="material-symbols-outlined text-[20px]">podcasts</span></a><a aria-label="Championship Support" class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center text-on-surface-variant hover:bg-secondary-container hover:text-on-secondary-container transition-all" href="#"><span class="material-symbols-outlined text-[20px]">support_agent</span></a><a aria-label="Tournament Feed" class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center text-on-surface-variant hover:bg-secondary-container hover:text-on-secondary-container transition-all" href="#"><span class="material-symbols-outlined text-[20px]">notifications_active</span></a></div></div><div class="lg:col-span-2 flex flex-col gap-space-sm"><span class="font-title-md text-title-md text-primary font-bold uppercase tracking-wider">Game Arena</span><a class="font-body-md text-body-md text-on-surface-variant hover:text-tertiary-fixed-dim transition-colors" href="#about">About Rung</a><a class="font-body-md text-body-md text-on-surface-variant hover:text-tertiary-fixed-dim transition-colors" href="#features">Modes &amp; Hokm</a><a class="font-body-md text-body-md text-on-surface-variant hover:text-tertiary-fixed-dim transition-colors" href="#coin-pool">Coin Pool Stakes</a><a class="font-body-md text-body-md text-on-surface-variant hover:text-tertiary-fixed-dim transition-colors" href="#reviews">Player Reviews</a></div><div class="lg:col-span-2 flex flex-col gap-space-sm"><span class="font-title-md text-title-md text-primary font-bold uppercase tracking-wider">Community</span><a class="font-body-md text-body-md text-on-surface-variant hover:text-tertiary-fixed-dim transition-colors" href="#community">Royal Clubs</a><a class="font-body-md text-body-md text-on-surface-variant hover:text-tertiary-fixed-dim transition-colors" href="#blog">Strategy Guides</a><a class="font-body-md text-body-md text-on-surface-variant hover:text-tertiary-fixed-dim transition-colors" href="#">Terms of Service</a><a class="font-body-md text-body-md text-on-surface-variant hover:text-tertiary-fixed-dim transition-colors" href="#">Privacy Policy</a></div><div class="lg:col-span-4 flex flex-col gap-space-md"><span class="font-title-md text-title-md text-primary font-bold uppercase tracking-wider">Imperial Telegram</span><p class="font-body-md text-body-md text-on-surface-variant">Receive exclusive tournament notices, coin drop codes, and season masterclasses.</p><div class="flex items-center gap-space-xs"><div class="relative flex-1"><input class="w-full bg-surface-container-high text-on-surface placeholder:text-outline px-space-md py-space-sm rounded-lg font-body-md text-body-md focus:outline-none focus:ring-1 focus:ring-tertiary" placeholder="Enter your player email" type="email"></div><button id="newsletter-join" class="px-space-md py-space-sm bg-primary-container text-on-primary-container rounded-lg font-label-lg text-label-lg hover:brightness-110 active:scale-95 transition-all shadow-[0_0_12px_rgba(245,166,35,0.3)]" type="button">Join</button></div><div class="flex flex-wrap items-center gap-space-sm pt-space-xs"><div class="flex items-center gap-space-xs px-space-md py-space-xs rounded-lg bg-surface-container-high text-on-surface"><span class="material-symbols-outlined text-[20px] text-tertiary">install_mobile</span><div class="flex flex-col"><span class="font-label-sm text-[10px] leading-tight text-on-surface-variant uppercase">Available on</span><span class="font-label-lg text-label-sm font-bold text-on-surface">App Store</span></div></div><div class="flex items-center gap-space-xs px-space-md py-space-xs rounded-lg bg-surface-container-high text-on-surface"><span class="material-symbols-outlined text-[20px] text-primary">smart_display</span><div class="flex flex-col"><span class="font-label-sm text-[10px] leading-tight text-on-surface-variant uppercase">Get it on</span><span class="font-label-lg text-label-sm font-bold text-on-surface">Google Play</span></div></div></div></div></div><div class="pt-space-lg flex flex-col sm:flex-row items-center justify-between gap-space-md"><span class="font-body-md text-body-md text-outline">© 2026 Rung King Entertainment Ltd. All rights reserved. Master of Court Piece.</span><div class="flex items-center gap-space-lg"><a class="font-label-sm text-label-sm text-outline hover:text-on-surface transition-colors" href="#">Fair Play Code</a><a class="font-label-sm text-label-sm text-outline hover:text-on-surface transition-colors" href="#">Security &amp; Integrity</a></div></div></div></footer>
+
+<script>
+(function(){
+  var $=function(i){return document.getElementById(i)};
+  // mobile menu
+  var mb=$('menu-btn'),mm=$('mobile-menu');
+  mb.addEventListener('click',function(){var o=mm.classList.toggle('hidden')===false;mb.setAttribute('aria-expanded',o);mb.firstElementChild.textContent=o?'close':'menu';});
+  mm.addEventListener('click',function(e){if(e.target.closest('a')){mm.classList.add('hidden');mb.setAttribute('aria-expanded','false');mb.firstElementChild.textContent='menu';}});
+  // how-to-play walkthrough
+  var steps=[
+   {t:'The Basics',items:[['4 Players, 2 Teams','You (bottom) & the player across (top) are partners. Left & right are the rival team. You never see each other\'s cards — coordinate through trick plays only!'],['Partner Play ♥','Feed your partner: if they are currently winning the trick, play your smallest card in suit. Don\'t waste high cards stealing their tricks!']]},
+   {t:'Calling the Rung',items:[['Five Cards First','The eldest hand receives 5 cards and names the Rung (trump suit) before the rest of the deck is dealt.'],['Pick Wisely','Three high honors or four low cards in a suit make the strongest calls. The Rung beats every other suit.']]},
+   {t:'Winning a Sar',items:[['Follow Suit','Each player must follow the lead suit if able. Highest card of the lead suit wins — unless a Rung is played.'],['Trump Cuts','No cards in the lead suit? Play a Rung to cut the trick and take the Sar.']]},
+   {t:'Scoring the Round',items:[['7 Sars Wins','The first partnership to capture 7 Sars takes the round and the coins on the table.'],['The Court','Win all 7 Sars in a row from the deal for a "Court" — a bonus that doubles the stakes.']]},
+   {t:'Ready to Play',items:[['Grab Your Coins','New players receive 20,000 free coins. Start in the Beginner\'s Courtyard and work up to the Emperor tables.'],['Invite a Friend','Share a Room ID to team up with a friend, or queue solo and let matchmaking find your partner.']]}
+  ];
+  var i=0,modal=$('rules-modal'),body=$('rules-body'),bar=$('rules-steps'),title=$('rules-title'),next=$('rules-next');
+  function esc(x){return x.replace(/&/g,'&amp;').replace(/</g,'&lt;')}
+  function render(){
+    var s=steps[i];title.textContent=s.t;
+    body.innerHTML=s.items.map(function(it){return '<div class="flex items-start gap-space-sm"><div class="w-2.5 h-2.5 rounded-full bg-primary mt-2 flex-shrink-0"></div><div class="flex flex-col"><strong class="text-on-surface font-title-md text-title-md">'+esc(it[0])+'</strong><p class="font-body-md text-body-md text-on-surface-variant mt-1">'+esc(it[1])+'</p></div></div>'}).join('');
+    bar.innerHTML=steps.map(function(_,n){return '<div class="h-1.5 '+(n===i?'w-6 bg-primary':'w-2 bg-surface-variant')+' rounded-full transition-all"></div>'}).join('');
+    next.textContent=i===steps.length-1?'START PLAYING':'NEXT →';
+  }
+  function open(){i=0;render();modal.classList.remove('hidden');next.focus();}
+  function close(){modal.classList.add('hidden');}
+  $('open-rules').addEventListener('click',open);
+  $('rules-close').addEventListener('click',close);
+  modal.addEventListener('click',function(e){if(e.target===modal)close();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});
+  next.addEventListener('click',function(){if(i<steps.length-1){i++;render();}else{close();location.hash='download';}});
+  // newsletter placeholder
+  var nj=$('newsletter-join');nj.addEventListener('click',function(){var inp=nj.previousElementSibling.querySelector('input');if(inp&&inp.checkValidity()&&inp.value){nj.textContent='Joined ✓';inp.value='';}else if(inp){inp.reportValidity();}});
+})();
+</script>
+</body></html>
